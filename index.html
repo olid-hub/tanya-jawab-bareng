@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Tanya Bareng – Trivia Indonesia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#1d3b5c;--mute:#6b86a3;--blue:#8fcdfb;--blue-d:#4aa8f0;--tint:#eaf6ff;--line:#cfe8fb;--ok:#bdeccb;--ok-i:#1f6b3a;--no:#ffd3d3;--no-i:#9b2f2f;--gold:#ffe27a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;min-height:100vh}
+main{max-width:520px;margin:0 auto;padding:24px 20px 48px}
+h1{font-size:30px;line-height:1.15;margin:0 0 4px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:22px;margin:0 0 12px;font-weight:800}
+p{margin:0 0 16px;color:var(--mute)}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:16px;font-weight:800}
+.dot{width:28px;height:28px;border-radius:50%;background:var(--blue);display:grid;place-items:center}
+.nav{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 24px}
+.nav button{background:var(--tint);border:2px solid var(--line);padding:5px 11px;font-size:13px}
+.nav button[aria-current="true"]{background:var(--blue);border-color:var(--blue-d)}
+.card{background:var(--tint);border:2px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px}
+label,.lb{display:block;font-weight:700;margin-bottom:8px}
+input{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:12px 14px;outline:none}
+input:focus-visible,button:focus-visible{outline:3px solid var(--blue-d);outline-offset:2px}
+.row{display:flex;gap:10px}
+button{font:inherit;font-weight:800;color:var(--ink);background:var(--blue);border:0;border-radius:14px;padding:12px 18px;cursor:pointer;transition:transform .12s}
+button:active{transform:scale(.97)}
+button.ghost{background:transparent;border:2px solid var(--line)}
+button.link{background:none;padding:6px 0;color:var(--blue-d);text-decoration:underline}
+button:disabled{opacity:.45;cursor:not-allowed}
+.wide{width:100%}.hidden{display:none}
+.code{font-size:44px;font-weight:800;letter-spacing:.18em;text-align:center;background:var(--bg);border:2px dashed var(--blue-d);border-radius:18px;padding:10px 0 10px .18em;margin:8px 0 4px}
+.slots{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.slot{background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:10px 12px;min-height:54px;display:flex;align-items:center;gap:10px;font-weight:700}
+.slot.empty{color:var(--mute);border-style:dashed;font-weight:500}
+.av{width:30px;height:30px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font-size:14px;flex:none}
+.tB .av{background:#ffe0a8}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{background:var(--bg);border:2px solid var(--line);padding:8px 14px;font-size:14px}
+.seg button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue-d)}
+.hint{font-size:13px;color:var(--mute);margin:8px 0 0}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:10px}
+.tag{background:var(--tint);border:2px solid var(--line);border-radius:99px;padding:0 10px;font-size:13px}
+.bar{height:10px;background:var(--tint);border-radius:99px;overflow:hidden;margin-bottom:22px;border:1px solid var(--line)}
+.bar i{display:block;height:100%;width:100%;background:var(--blue-d);transition:width 1s linear}
+.q{font-size:24px;line-height:1.3;font-weight:800;margin:0 0 20px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;background:var(--bg);border:2px solid var(--line);padding:14px 16px;font-weight:700}
+.opt:hover:not(:disabled){background:var(--tint);border-color:var(--blue-d)}
+.opt.ok{background:var(--ok);border-color:var(--ok-i);color:var(--ok-i);opacity:1}
+.opt.no{background:var(--no);border-color:var(--no-i);color:var(--no-i);opacity:1}
+.opt:disabled{cursor:default;opacity:.7}
+.score{display:grid;gap:8px;margin:0 0 18px}
+.score .chip{min-width:0;padding:6px 4px;text-align:center;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;user-select:none}
+.score .chip b{font-size:18px}
+.chip.span2{grid-column:span 2}.chip.all{grid-column:1/-1}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.skills button{background:var(--bg);border:2px solid var(--line);padding:6px 2px;font-size:12px;line-height:1.2;min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.skills i{font-style:normal;font-size:20px}
+.skills button.on{background:var(--gold);border-color:#e8bf2c}
+@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.04)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.opt.ok{animation:pop .4s}.opt.no{animation:shake .4s}
+@media (prefers-reduced-motion:reduce){.opt.ok,.opt.no{animation:none}}
+.chip{flex:1;min-width:110px;background:var(--tint);border:2px solid var(--line);border-radius:14px;padding:8px 12px;font-size:14px}
+.chip b{display:block;font-size:20px}
+.chip.done,.chip.win{border-color:var(--blue-d)}
+.chip.win{background:var(--gold);border-color:#e8bf2c}
+.crown{font-size:72px;text-align:center;line-height:1.1}
+.big{font-size:34px;font-weight:800;text-align:center;margin:4px 0 2px;letter-spacing:-.02em}
+.sub{text-align:center;font-size:20px;font-weight:700;margin-bottom:20px}
+.rank{display:grid;gap:8px;margin-bottom:20px}
+.rank .chip{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:16px}
+.rank .chip b{display:inline;font-size:20px}
+.note{font-size:13px;color:var(--mute);text-align:center;margin-top:24px}
+button{min-height:48px}.nav button,.seg button{min-height:40px}button.link{min-height:0}
+.opt{font-size:17px}.fb{text-align:center;font-weight:800;margin:14px 0 0;min-height:24px}
+@media(min-width:700px){body{background:var(--tint)}main{background:var(--bg);margin:24px auto;min-height:calc(100vh - 48px);border:2px solid var(--line);border-radius:28px;padding:28px 28px 48px}}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><span class="dot">?</span>Tanya Bareng<button class="ghost" id="sn" style="margin-left:auto;min-height:36px;padding:4px 12px;font-size:13px">🔊 Suara</button></div>
+
+<section id="lobby">
+  <h1>Trivia bahasa Indonesia, main bareng teman.</h1>
+  <p>Maksimal 4 pemain. Buat room, atur permainannya, lalu mulai.</p>
+  <div class="card"><label for="nama">Namamu</label><input id="nama" maxlength="12" placeholder="Misalnya: Budi" autocomplete="off"></div>
+  <button class="wide" id="buat">Buat room baru</button>
+  <div class="card" style="margin-top:16px"><label for="kode">Punya kode room?</label>
+    <div class="row"><input id="kode" maxlength="4" placeholder="ABCD" autocomplete="off" style="text-transform:uppercase"><button class="ghost" id="masuk">Masuk</button></div></div>
+</section>
+
+<section id="room" class="hidden">
+  <h2>Ruang tunggu</h2>
+  <div class="code" id="roomcode">ABCD</div>
+  <p style="text-align:center;margin:0">Bagikan kode ini ke teman-temanmu.</p>
+  <p style="text-align:center;margin:10px 0 0"><button class="ghost" id="sh">Bagikan link ajakan</button></p>
+  <p class="hint" id="shm" style="text-align:center"></p>
+  <div class="slots" id="slots"></div>
+  <div class="card"><span class="lb">Mode main</span><div class="seg" id="gm"></div><p class="hint" id="mdesc"></p></div>
+  <div class="card">
+    <span class="lb">Waktu per soal</span><div class="seg" id="gt"></div>
+    <span class="lb" style="margin-top:14px">Jumlah soal</span><div class="seg" id="gn"></div>
+    <span class="lb" style="margin-top:14px">Tema soal</span><div class="seg" id="gh"></div>
+    <p class="hint"><button class="link" id="ta">Pilih semua</button> · <button class="link" id="tr">Acak 3 tema</button></p>
+    <p class="hint" id="avail"></p>
+  </div>
+  <button class="wide" id="mulai">Mulai main</button>
+  <p class="hint" id="why" style="text-align:center"></p>
+  </section>
+
+<section id="game" class="hidden">
+  <div class="top"><span id="no"></span><span class="tag" id="th"></span><span id="tm"></span></div>
+  <div class="bar"><i id="tb"></i></div>
+  <div class="score" id="score"></div>
+  <p class="q" id="q"></p>
+  <div class="opts" id="opts"></div>
+  <p class="fb" id="fb"></p>
+  <p class="hint" id="ex" style="text-align:center;font-size:14px"></p>
+  <button class="wide hidden" id="lj" style="margin-top:12px">Lanjut</button>
+  <p class="hint" style="margin:16px 0 0;text-align:center">Bantuan, sekali pakai per game</p>
+  <div class="skills" id="hp"><button id="h5"><i>✂️</i>50:50</button><button id="ht"><i>⏱️</i>+10 dtk</button><button id="hd"><i>✨</i>Poin ×2</button><button id="hs"><i>⏭️</i>Lewati</button></div>
+  <div class="seg" id="rx" style="justify-content:center;margin-top:10px" aria-label="Kirim reaksi"></div>
+  <p class="hint" id="rt" style="text-align:center;min-height:22px"></p>
+</section>
+
+<section id="end" class="hidden">
+  <div class="crown" id="crown">👑</div>
+  <div class="big" id="final"></div>
+  <p class="sub" id="msg"></p>
+  <div class="rank" id="rank"></div>
+  <button class="wide" id="lagi">Main lagi</button>
+</section>
+
+<p class="note">Tanya Bareng · trivia bahasa Indonesia untuk main bareng teman.</p>
+</main>
+
+<script type="module">
+import{initializeApp}from"https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
+import{getAuth,signInAnonymously}from"https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js";
+import{getDatabase,ref,get,set,update,onValue}from"https://www.gstatic.com/firebasejs/12.18.0/firebase-database.js";
+const cfg={apiKey:"AIzaSyBlEPWH4mEqnL030JiCifslNZbOS8Y9sIY",authDomain:"tanya-jawab-bareng.firebaseapp.com",databaseURL:"https://tanya-jawab-bareng-default-rtdb.asia-southeast1.firebasedatabase.app",projectId:"tanya-jawab-bareng",storageBucket:"tanya-jawab-bareng.firebasestorage.app",messagingSenderId:"274297851971",appId:"1:274297851971:web:6692b7dc10b838cdd3c4f6"};
+const $=i=>document.getElementById(i);
+const TH=["Umum","Sejarah","Budaya","Kuliner","Geografi","Bahasa","Game","Sains","Hewan","Olahraga","Musik","Film","Tokoh","Cerita Rakyat","Permainan Tradisional","Teknologi","Merek & Bisnis","Matematika","Hari Besar","Sejarah Dunia","Geografi Dunia","Luar Angkasa","Tubuh Manusia","Mitologi","Penemuan","Seni & Sastra","Makanan Dunia"];
+const GR=[["🇮🇩 Indonesia",["Umum","Sejarah","Budaya","Kuliner","Geografi","Bahasa","Tokoh","Cerita Rakyat","Permainan Tradisional","Hari Besar"]],["🌍 Dunia",["Sejarah Dunia","Geografi Dunia","Luar Angkasa","Sains","Hewan","Tubuh Manusia","Penemuan","Mitologi"]],["🎭 Hiburan & selera",["Game","Musik","Film","Olahraga","Seni & Sastra","Makanan Dunia"]],["💡 Lainnya",["Teknologi","Merek & Bisnis","Matematika"]]];
+const MODES=[["ffa","1v1v1v1"],["tim","2v2"],["bareng","Bareng"]];
+const MD={ffa:"Semua bersaing sendiri-sendiri, skor tertinggi menang. Bisa 2–4 pemain.",tim:"Dua tim: pemain 1 dan 3 Tim A, pemain 2 dan 4 Tim B. Butuh 4 pemain.",bareng:"Semua pemain satu tim, skor digabung. Bisa 2–4 pemain."};
+const EM=["👏","😂","😮","🔥"];
+let db,uid,code="",room=null,bank=[],off=0,snOn=true,ac=null,shownQ=-1,fbFor=-1,dbl=false,help={f:1,t:1,s:1,d:1},mine=null,ht=null,busy="",prev="",lastRx=0,wonSnd="";
+const now=()=>Date.now()+off,R=p=>ref(db,"rooms/"+code+(p?"/"+p:"")),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const gen=()=>{const c="ABCDEFGHJKLMNPQRSTUVWXYZ";let s="";for(let i=0;i<4;i++)s+=c[Math.floor(Math.random()*c.length)];return s};
+const isHost=()=>room&&room.host===uid;
+const plist=()=>Object.entries(room.players||{}).map(([id,p])=>({id,...p})).sort((a,b)=>a.t-b.t||(a.id<b.id?-1:1));
+const err=e=>{console.error(e);alert(e&&e.code==="PERMISSION_DENIED"?"Ditolak oleh aturan database. Cek tab Rules di Firebase.":"Ada masalah: "+(e.message||e))};
+const screens=["lobby","room","game","end"],show=id=>screens.forEach(s=>$(s).classList.toggle("hidden",s!==id));
+function beep(f,t,d,ty,v){try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+t;o.type=ty||"sine";o.frequency.value=f;g.gain.setValueAtTime(v||.12,s);g.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(g);g.connect(ac.destination);o.start(s);o.stop(s+d)}catch(e){}}
+function snd(k){if(!snOn)return;if(k==="ok"){beep(660,0,.14);beep(880,.12,.22)}else if(k==="no"){beep(220,0,.25,"sawtooth",.08);beep(165,.18,.3,"sawtooth",.08)}else if(k==="skill"){beep(520,0,.1,"triangle");beep(780,.09,.12,"triangle")}else if(k==="win")[523,659,784,1047].forEach((f,i)=>beep(f,i*.14,.28))}
+$("sn").onclick=()=>{snOn=!snOn;$("sn").textContent=snOn?"🔊 Suara":"🔇 Mati";if(snOn)snd("skill")};
+const app=initializeApp(cfg),auth=getAuth(app);db=getDatabase(app);
+try{await signInAnonymously(auth);uid=auth.currentUser.uid}catch(e){alert("Gagal masuk ke Firebase: "+e.message)}
+onValue(ref(db,".info/serverTimeOffset"),s=>off=s.val()||0);
+try{const t=await fetch("bank-soal.txt").then(r=>r.text());bank=t.split("\n").filter(Boolean).map(l=>{const f=l.split("|");return{t:f[0],q:f[1],o:[f[2],f[3],f[4],f[5]],e:f[6]}})}catch(e){alert("Bank soal gagal dimuat. Pastikan file bank-soal.txt ada di repository.")}
+try{$("nama").value=localStorage.getItem("tb_name")||""}catch(e){}
+const hh=location.hash.slice(1);if(/^[A-Za-z]{4}$/.test(hh))$("kode").value=hh.toUpperCase();
+const nm=()=>{const n=($("nama").value.trim()||"Pemain").slice(0,12);try{localStorage.setItem("tb_name",n)}catch(e){}return n};
+$("buat").onclick=async()=>{try{const n=nm();for(let i=0;i<10;i++){const c=gen();if((await get(ref(db,"rooms/"+c))).exists())continue;code=c;await set(R("host"),uid);await set(R("cfg"),{mode:"ffa",time:15,n:10,themes:TH.join(",")});await set(R("status"),"lobby");await set(R("players/"+uid),{name:n,t:now()});watch();return}}catch(e){err(e)}};
+$("masuk").onclick=async()=>{try{const n=nm(),c=$("kode").value.trim().toUpperCase();if(c.length<4)return $("kode").focus();const s=await get(ref(db,"rooms/"+c));if(!s.exists())return alert("Room tidak ditemukan");const v=s.val(),ps=v.players||{};if(!ps[uid]){if(v.status!=="lobby")return alert("Game sudah dimulai");if(Object.keys(ps).length>=4)return alert("Room penuh")}code=c;if(!ps[uid])await set(R("players/"+uid),{name:n,t:now()});watch()}catch(e){err(e)}};
+function watch(){onValue(R(),s=>{room=s.val();render()},err)}
+function render(){
+  if(!room){show("lobby");return}
+  const st=room.status;
+  if(st==="lobby"){prev=st;shownQ=-1;fbFor=-1;wonSnd="";busy="";drawRoom();show("room")}
+  else if(st==="playing"){if(prev!=="playing")help={f:1,t:1,s:1,d:1};prev=st;drawGame();show("game");hostTick()}
+  else{prev=st;drawEnd();show("end")}
+  reactions();
+}
+function chips(id,arr,on,fn,fmt){const el=$(id);el.innerHTML="";arr.forEach(v=>{const b=document.createElement("button");b.textContent=fmt(v);b.setAttribute("aria-pressed",on(v)?"true":"false");b.onclick=()=>fn(v);el.appendChild(b)})}
+const setCfg=p=>update(R("cfg"),p).catch(err),setTh=s=>setCfg({themes:[...s].join(",")});
+function drawThemes(th){const el=$("gh");el.innerHTML="";GR.forEach(g=>{const row=document.createElement("div");row.style.cssText="display:flex;justify-content:space-between;align-items:center;margin:12px 0 6px";row.innerHTML=`<span style="font-weight:700;font-size:14px">${g[0]}</span>`;const all=document.createElement("button");all.className="link";all.style.fontSize="13px";all.textContent="Pilih grup";all.onclick=()=>setTh(new Set([...th,...g[1]]));row.appendChild(all);el.appendChild(row);const d=document.createElement("div");d.className="seg";g[1].forEach(v=>{const b=document.createElement("button");b.textContent=v+" · "+bank.filter(x=>x.t===v).length;b.setAttribute("aria-pressed",th.has(v)?"true":"false");b.onclick=()=>{const n=new Set(th);if(n.has(v)){if(n.size>1)n.delete(v)}else n.add(v);setTh(n)};d.appendChild(b)});el.appendChild(d)})}
+$("ta").onclick=()=>isHost()&&setTh(new Set(TH));
+$("tr").onclick=()=>isHost()&&setTh(new Set(shuf(TH.slice()).slice(0,3)));
+function drawRoom(){
+  const c=room.cfg,ps=plist(),host=isHost(),th=new Set((c.themes||"").split(","));
+  $("roomcode").textContent=code;
+  $("slots").innerHTML=[0,1,2,3].map(i=>{const p=ps[i];return p?`<div class="slot ${c.mode==="tim"&&i%2?"tB":""}"><span class="av">${esc((p.name[0]||"?").toUpperCase())}</span><span>${esc(p.name)}${p.id===uid?" (kamu)":""}${p.id===room.host?" · host":""}${c.mode==="tim"?`<br><small style="color:var(--mute)">Tim ${i%2?"B":"A"}</small>`:""}</span></div>`:`<div class="slot empty">Menunggu pemain…</div>`}).join("");
+  if(host){chips("gm",MODES,m=>m[0]===c.mode,m=>setCfg({mode:m[0]}),m=>m[1]);chips("gt",[10,15,20,30],v=>c.time===v,v=>setCfg({time:v}),v=>v+" detik");chips("gn",[5,10,20,30,50,100,9999],v=>c.n===v,v=>setCfg({n:v}),v=>v>=9999?"Semua":v);drawThemes(th)}
+  else["gm","gt","gn","gh"].forEach(i=>$(i).innerHTML="");
+  const total=bank.filter(b=>th.has(b.t)).length,mn=MODES.find(m=>m[0]===c.mode)[1];
+  $("mdesc").textContent=host?MD[c.mode]:`Mode ${mn}, ${c.time} detik per soal, ${c.n>=9999?"semua":c.n} soal, ${th.size} tema. Host yang mengatur.`;
+  $("avail").textContent=host?`${th.size} dari ${TH.length} tema dipilih, total ${total} soal.`:"";
+  $("ta").parentElement.style.display=host?"":"none";
+  const ok=c.mode==="tim"?ps.length===4:ps.length>=2;
+  $("mulai").style.display=host?"":"none";$("mulai").disabled=!ok;
+  $("why").textContent=host?(ok?"":(c.mode==="tim"?"Mode 2v2 butuh 4 pemain.":"Butuh minimal 2 pemain.")):"Menunggu host memulai game…";
+}
+$("mulai").onclick=async()=>{try{const c=room.cfg,th=new Set(c.themes.split(","));let ids=shuf(bank.map((b,i)=>i).filter(i=>th.has(bank[i].t)));if(c.n<9999)ids=ids.slice(0,c.n);if(!ids.length)return alert("Tidak ada soal untuk tema ini");const s=now();await update(R(),{stats:null,answers:null,ext:null,game:{qi:0,qids:ids.join(","),perms:ids.map(()=>shuf([0,1,2,3]).join("")).join(","),phase:"q",s,endAt:s+c.time*1000},status:"playing"})}catch(e){err(e)}};
+function drawGame(){
+  const g=room.game,c=room.cfg,ids=g.qids.split(","),perms=g.perms.split(","),Q=bank[+ids[g.qi]],ps=plist(),ans=(room.answers||{})[g.qi]||{},st=room.stats||{},rev=g.phase==="r";
+  mine=ans[uid]||null;
+  if(shownQ!==g.qi){shownQ=g.qi;dbl=false;$("hd").classList.remove("on");$("fb").textContent="";$("ex").textContent="";$("no").textContent=`Soal ${g.qi+1} dari ${ids.length}`;$("th").textContent=Q.t;$("q").textContent=Q.q;$("opts").innerHTML=perms[g.qi].split("").map(i=>`<button class="opt" data-i="${i}">${esc(Q.o[+i])}</button>`).join("");[...$("opts").children].forEach(b=>b.onclick=()=>pick(+b.dataset.i))}
+  [...$("opts").children].forEach(b=>{const i=+b.dataset.i;b.disabled=!!mine||rev;b.classList.toggle("ok",rev&&i===0);b.classList.toggle("no",rev&&!!mine&&mine.c===i&&i!==0);b.style.borderColor=mine&&!rev&&mine.c===i?"var(--blue-d)":""});
+  if(rev){const me=st[uid]||{},ok=!!mine&&mine.c===0;$("fb").textContent=mine&&mine.c===9?"Soal dilewati":ok?`Benar! +${me.g} poin`+(me.k>=3?` · 🔥 ${me.k} beruntun`:""):(mine?"Belum tepat":"Waktu habis");$("fb").style.color=ok?"var(--ok-i)":"var(--no-i)";$("ex").textContent=Q.e||"";if(fbFor!==g.qi){fbFor=g.qi;snd(ok?"ok":mine&&mine.c===9?"skill":"no")}}
+  $("h5").disabled=!help.f||!!mine||rev;$("ht").disabled=!help.t||rev;$("hd").disabled=!help.d||!!mine||rev;$("hs").disabled=!help.s||!!mine||rev;
+  const sum=f=>ps.reduce((s,p,i)=>s+(f(i)?(st[p.id]?.s||0):0),0);let h="";
+  if(c.mode==="bareng")h+=`<div class="chip all"><b>${sum(()=>1)}</b>Skor bersama</div>`;
+  if(c.mode==="tim")h+=[0,1].map(t=>`<div class="chip span2"><b>${sum(i=>i%2===t)}</b>Tim ${"AB"[t]}</div>`).join("");
+  ps.forEach(p=>{const s=st[p.id]||{},d=!!ans[p.id]&&!rev;h+=`<div class="chip${d?" done":""}"><b>${s.s||0}</b>${esc(p.name)}${d?" ✓":""}${s.k>=2?" 🔥"+s.k:""}</div>`});
+  $("score").style.gridTemplateColumns="repeat("+Math.max(2,ps.length)+",1fr)";$("score").innerHTML=h;
+}
+setInterval(()=>{if(!room||room.status!=="playing")return;const g=room.game,t=room.cfg.time*1000,l=Math.max(0,g.endAt-now());$("tb").style.transition="none";if(g.phase==="q"){$("tm").textContent=Math.ceil(l/1000)+" dtk";$("tb").style.width=Math.min(100,l/t*100)+"%"}else{$("tm").textContent="Selesai";$("tb").style.width="0%"}},250);
+async function pick(c){if(mine||!room||room.game.phase!=="q")return;const g=room.game;mine={c};await set(R(`answers/${g.qi}/${uid}`),{c,l:Math.max(0,Math.round((g.endAt-now())/1000)),d:dbl}).catch(err)}
+$("h5").onclick=()=>{if(!help.f||mine||room.game.phase!=="q")return;help.f=0;snd("skill");let n=0;[...$("opts").children].forEach(b=>{if(+b.dataset.i!==0&&n<2){b.style.visibility="hidden";n++}});drawGame()};
+$("ht").onclick=()=>{if(!help.t||room.game.phase!=="q")return;help.t=0;snd("skill");set(R(`ext/${room.game.qi}/${uid}`),true).catch(err);drawGame()};
+$("hd").onclick=()=>{if(!help.d||mine||room.game.phase!=="q")return;help.d=0;dbl=true;$("hd").classList.add("on");$("fb").style.color="var(--ink)";$("fb").textContent="Poin ×2 aktif untuk soal ini!";snd("skill");drawGame()};
+$("hs").onclick=()=>{if(!help.s||mine||room.game.phase!=="q")return;help.s=0;snd("skill");pick(9)};
+function hostTick(){
+  clearTimeout(ht);if(!isHost()||room.status!=="playing")return;
+  const g=room.game,c=room.cfg,ps=plist();
+  if(g.phase==="q"){const ext=Object.keys((room.ext||{})[g.qi]||{}).length,want=g.s+c.time*1000+ext*10000;if(g.endAt!==want){update(R("game"),{endAt:want}).catch(err);return}
+    const n=Object.keys((room.answers||{})[g.qi]||{}).length,d=g.endAt-now();if(n>=ps.length||d<=0)reveal();else ht=setTimeout(hostTick,Math.min(d,1000))}
+  else{const d=g.rAt+4000-now();if(d<=0)next();else ht=setTimeout(hostTick,d)}
+}
+async function reveal(){
+  const g=room.game,c=room.cfg,ans=(room.answers||{})[g.qi]||{},st=room.stats||{},out={};
+  if(busy==="r"+g.qi)return;busy="r"+g.qi;
+  plist().forEach(p=>{const a=ans[p.id],s=st[p.id]||{s:0,k:0};let k=s.k||0,gn=0;if(a&&a.c===0){k++;gn=(10+Math.round(5*Math.min(a.l||0,c.time)/c.time)+(k>=3?5:0))*(a.d?2:1)}else if(!(a&&a.c===9))k=0;out[p.id]={s:(s.s||0)+gn,k,g:gn}});
+  try{await update(R(),{stats:out,"game/phase":"r","game/rAt":now()})}catch(e){busy="";err(e)}
+}
+async function next(){
+  const g=room.game,c=room.cfg,total=g.qids.split(",").length;if(busy==="n"+g.qi)return;busy="n"+g.qi;
+  try{if(g.qi+1>=total)await set(R("status"),"finished");else{const s=now();await update(R("game"),{qi:g.qi+1,phase:"q",s,endAt:s+c.time*1000})}}catch(e){busy="";err(e)}
+}
+function drawEnd(){
+  const c=room.cfg,ps=plist(),st=room.stats||{},sc=p=>st[p.id]?.s||0,n=room.game?room.game.qids.split(",").length:0,row=(p,w,x="")=>`<div class="chip${w?" win":""}"><span>${w?"👑 ":""}${esc(p.name)}${x}</span><b>${sc(p)}</b></div>`;
+  let h="",big,sub,cr="👑";
+  if(c.mode==="ffa"){const top=Math.max(...ps.map(sc)),w=ps.filter(p=>sc(p)===top);big=w.map(p=>p.name).join(" & ")+(w.length>1?" menang bersama!":" menang!");sub=top+" poin";[...ps].sort((a,b)=>sc(b)-sc(a)).forEach(p=>h+=row(p,sc(p)===top))}
+  else if(c.mode==="tim"){const t=[0,1].map(k=>ps.reduce((s,p,i)=>s+(i%2===k?sc(p):0),0));big=t[0]===t[1]?"Seri!":(t[0]>t[1]?"Tim A menang!":"Tim B menang!");sub=`Tim A ${t[0]} : ${t[1]} Tim B`;if(t[0]===t[1])cr="🤝";ps.forEach((p,i)=>h+=row(p,(t[0]>t[1]&&i%2===0)||(t[1]>t[0]&&i%2===1),` (Tim ${"AB"[i%2]})`))}
+  else{const tot=ps.reduce((s,p)=>s+sc(p),0),good=tot>=n*20*ps.length*.45;big=good?"Kalian kompak!":"Seru! Coba lagi.";sub=tot+" poin";if(!good)cr="🎉";ps.forEach(p=>h+=row(p,good))}
+  if(!isHost())sub+=" · Menunggu host untuk main lagi";
+  $("crown").textContent=cr;$("final").textContent=big;$("msg").textContent=sub;$("rank").innerHTML=h;$("lagi").style.display=isHost()?"":"none";
+  if(wonSnd!==code){wonSnd=code;snd("win")}
+}
+$("lagi").onclick=()=>update(R(),{status:"lobby",game:null,answers:null,stats:null,ext:null}).catch(err);
+EM.forEach(e=>{const b=document.createElement("button");b.textContent=e;b.setAttribute("aria-label","Kirim reaksi "+e);b.onclick=()=>set(R("react/"+uid),{e,t:now()}).catch(err);$("rx").appendChild(b)});
+function reactions(){Object.entries(room.react||{}).forEach(([id,v])=>{if(v.t>lastRx&&now()-v.t<4000){lastRx=v.t;const p=(room.players||{})[id];$("rt").textContent=(p?p.name:"?")+": "+v.e;setTimeout(()=>$("rt").textContent="",2500)}})}
+$("sh").onclick=()=>{const u=location.href.split("#")[0]+"#"+code,m=t=>$("shm").textContent=t;if(navigator.share)navigator.share({title:"Tanya Bareng",text:"Ayo main trivia bareng! Kode room: "+code,url:u}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(u).then(()=>m("Link disalin. Kirim ke temanmu!"),()=>m("Kirim kode "+code+" ke temanmu."));else m("Kirim kode "+code+" ke temanmu.")};
+
+</script>
+</body>
+</html>
