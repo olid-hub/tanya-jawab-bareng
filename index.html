@@ -70,7 +70,7 @@ details.grp summary em{font-style:normal;font-size:13px;color:var(--b2);backgrou
 .pl.done{border-color:var(--b2);background:var(--tint)}
 .pl.span2{grid-column:span 2}.pl.all{grid-column:1/-1}
 .qcard{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--sh);margin-bottom:12px}
-.q{font-size:22px;line-height:1.3;font-weight:800;margin:0;letter-spacing:-.01em}
+.q{color:var(--ink);font-size:22px;line-height:1.3;font-weight:800;margin:0;letter-spacing:-.01em}
 .opts{display:grid;gap:10px}
 .opt{display:flex;align-items:center;gap:12px;text-align:left;width:100%;min-height:60px;padding:10px 14px;background:var(--card);border:2px solid var(--line);border-radius:18px;font-size:16px}
 .opt i{font-style:normal;width:34px;height:34px;border-radius:11px;background:var(--tint);color:var(--b2);display:grid;place-items:center;flex:none;font-weight:800}
@@ -93,6 +93,18 @@ details.grp summary em{font-style:normal;font-size:13px;color:var(--b2);backgrou
 .rank{display:grid;gap:8px;margin-bottom:18px}
 .rk{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 16px;font-weight:700}
 .rk b{font-size:22px}.rk.win{background:var(--gold);border-color:#e8bf2c}
+.sm{min-height:36px;padding:0 12px;font-size:13px;border-radius:12px;width:auto}
+.cin{display:flex;gap:8px;align-items:center;margin-top:8px}.cin input{min-height:42px;max-width:140px;font-size:14px}.cin span{font-size:12px;color:var(--mute)}
+.sheet{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;max-width:500px;margin:0 auto;padding-top:env(safe-area-inset-top)}
+.sh-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px 8px;font-size:18px}
+.sh-tools{padding:0 16px 8px}.qrow{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.sh-list{flex:1;overflow:auto;padding:4px 16px 12px;-webkit-overflow-scrolling:touch}
+.sh-foot{padding:10px 16px calc(10px + env(safe-area-inset-bottom));border-top:1.5px solid var(--line);font-weight:800;text-align:center;background:var(--card)}
+.pill.s{min-height:34px;padding:0 10px;font-size:13px}.pill small{opacity:.6;margin-left:5px;font-weight:600}
+details.grp summary{padding:11px 14px}
+.pov{position:fixed;inset:0;z-index:60;background:rgba(244,250,255,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;font-size:24px;font-weight:800;text-align:center;padding:24px}
+.cd{font-size:11px;color:var(--mute);font-weight:700}
+#pz{min-height:34px;padding:0 12px}
 .note{font-size:12px;color:var(--mute);text-align:center;margin-top:20px}
 @media (min-width:700px){body{padding:24px 0}main{background:rgba(255,255,255,.55);border:1.5px solid var(--line);border-radius:32px;padding:24px 22px;box-shadow:var(--sh)}}
 </style>
@@ -121,22 +133,26 @@ details.grp summary em{font-style:normal;font-size:13px;color:var(--b2);backgrou
   <div class="card">
     <div class="cfgsec"><h3>Mode main</h3><div class="modes" id="gm"></div></div>
     <p class="hint" id="mdesc"></p>
-    <div class="cfgsec"><h3>Waktu per soal</h3><div class="pills" id="gt"></div><h3>Jumlah soal</h3><div class="pills" id="gn"></div></div>
+    <div class="cfgsec"><h3>Waktu per soal</h3><div class="pills" id="gt"></div>
+      <div class="cin"><input id="tIn" type="number" inputmode="numeric" min="5" max="120" placeholder="Ketik detik"><span>atau ketik sendiri, 5–120 detik</span></div>
+      <h3>Jumlah soal</h3><div class="pills" id="gn"></div>
+      <div class="cin"><input id="nIn" type="number" inputmode="numeric" min="1" max="500" placeholder="Ketik jumlah"><span>atau ketik sendiri, 1–500 soal</span></div></div>
   </div>
-  <div class="cfgsec"><div class="rowb"><h3>Tema dan subtema</h3><span><button class="link" id="ta">Pilih semua</button><button class="link" id="tr">Acak 6</button></span></div><div id="gh"></div></div>
-  <div class="dock"><div class="sum" id="avail"></div><button class="pri" id="mulai">Mulai main</button><p class="hint" id="why"></p></div>
+  <div class="card"><h3>Tema dan subtema</h3><div class="sum" id="avail" style="font-weight:800"></div><button class="ghost cfgsec" id="openSheet" style="width:100%;margin-top:10px">Pilih tema dan subtema</button></div>
+  <div class="dock"><button class="pri" id="mulai">Mulai main</button><p class="hint" id="why"></p></div>
 </section>
 
 <section id="game" class="hidden">
-  <div class="hd"><span id="no"></span><span class="tag" id="th"></span><span id="tm"></span></div>
+  <div class="hd"><span id="no"></span><span class="tag" id="th"></span><button class="ghost sm hidden" id="pz" aria-label="Jeda">Jeda</button><span id="tm"></span></div>
   <div class="bar"><i id="tb"></i></div>
   <div class="sb" id="score"></div>
   <div class="qcard"><p class="q" id="q"></p></div>
   <div class="opts" id="opts"></div>
+  <button class="pri" id="lock" disabled style="margin-top:12px">Kunci jawaban</button>
   <p class="fb" id="fb"></p>
   <p class="hint" id="ex" style="text-align:center;font-size:14px;margin-top:0"></p>
-  <h3 style="text-align:center;margin:14px 0 8px">Bantuan, sekali per game</h3>
-  <div class="skills" id="hp"><button id="h5"><i>✂️</i>50:50</button><button id="ht"><i>⏱️</i>+10 dtk</button><button id="hd"><i>✨</i>Poin ×2</button><button id="hs"><i>⏭️</i>Lewati</button></div>
+  <h3 style="text-align:center;margin:14px 0 8px">Bantuan · ada jeda pakai</h3>
+  <div class="skills" id="hp"><button id="h5"><i>✂️</i>50:50<small class="cd"></small></button><button id="ht"><i>⏱️</i>+10 dtk<small class="cd"></small></button><button id="hd"><i>✨</i>Poin ×2<small class="cd"></small></button><button id="hs"><i>⏭️</i>Lewati<small class="cd"></small></button></div>
   <div class="rx" id="rx"></div>
   <p class="hint" id="rt" style="text-align:center;min-height:22px"></p>
 </section>
@@ -151,6 +167,14 @@ details.grp summary em{font-style:normal;font-size:13px;color:var(--b2);backgrou
 
 <p class="note">Tanya Bareng · trivia bahasa Indonesia untuk main bareng teman.</p>
 </main>
+<div id="sheet" class="sheet hidden" role="dialog" aria-modal="true" aria-label="Pilih tema">
+  <div class="sh-head"><b>Pilih tema</b><button class="pri sm" id="shDone">Selesai</button></div>
+  <div class="sh-tools"><input id="shq" type="search" placeholder="Cari subtema, mis. psikologi" autocomplete="off">
+    <div class="qrow"><button class="pill s" id="sAll">Pilih semua</button><button class="pill s" id="sNone">Hapus semua</button><button class="pill s" id="sRand">Acak 8</button><button class="pill s" id="sOpen">Buka semua</button></div></div>
+  <div class="sh-list" id="shl"></div>
+  <div class="sh-foot" id="shs"></div>
+</div>
+<div id="pov" class="pov hidden"><div>⏸ Game dijeda</div><p id="povt" style="font-size:15px;font-weight:600;margin:0"></p><button class="pri" id="rs" style="width:auto;padding:0 28px">Lanjutkan</button></div>
 <script type="module">
 import{initializeApp}from"https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
 import{getAuth,signInAnonymously}from"https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js";
@@ -160,7 +184,8 @@ const $=i=>document.getElementById(i);
 const MODES=[["ffa","1v1v1v1","⚔️"],["tim","2v2","🤝"],["bareng","Bareng","🧩"]];
 const MD={ffa:"Semua bersaing sendiri-sendiri, skor tertinggi menang. Bisa 2–4 pemain.",tim:"Dua tim: pemain 1 dan 3 Tim A, pemain 2 dan 4 Tim B. Butuh 4 pemain.",bareng:"Semua pemain satu tim, skor digabung. Bisa 2–4 pemain."};
 const EM=["👏","😂","😮","🔥"];
-let db,uid,code="",room=null,bank=[],off=0,snOn=true,ac=null,shownQ=-1,fbFor=-1,dbl=false,help={f:1,t:1,s:1,d:1},mine=null,ht=null,busy="",prev="",lastRx=0,wonSnd="";
+let db,uid,code="",room=null,bank=[],off=0,snOn=true,ac=null,shownQ=-1,fbFor=-1,dbl=false,rdy={f:0,t:0,d:0,s:0},pending=null,mine=null,ht=null,busy="",prev="",lastRx=0,wonSnd="";
+const CD={f:3,t:4,d:5,s:6};
 const now=()=>Date.now()+off,R=p=>ref(db,"rooms/"+code+(p?"/"+p:"")),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const gen=()=>{const c="ABCDEFGHJKLMNPQRSTUVWXYZ";let s="";for(let i=0;i<4;i++)s+=c[Math.floor(Math.random()*c.length)];return s};
@@ -175,7 +200,7 @@ $("sn").onclick=()=>{snOn=!snOn;$("sn").textContent=snOn?"🔊 Suara":"🔇 Mati
 const app=initializeApp(cfg),auth=getAuth(app);db=getDatabase(app);
 try{await signInAnonymously(auth);uid=auth.currentUser.uid}catch(e){alert("Gagal masuk ke Firebase: "+e.message)}
 onValue(ref(db,".info/serverTimeOffset"),s=>off=s.val()||0);
-try{const t=await fetch("bank-soal.txt").then(r=>r.text());bank=t.split("\n").filter(Boolean).map(l=>{const f=l.split("|");return{m:f[0],t:f[1],q:f[2],o:[f[3],f[4],f[5],f[6]],e:f[7]}})}catch(e){alert("Bank soal gagal dimuat. Pastikan file bank-soal.txt ada di repository.")}
+try{const t=await fetch("bank-soal.txt",{cache:"no-cache"}).then(r=>r.text());bank=t.split("\n").filter(Boolean).map(l=>{const f=l.split("|");return{m:f[0],t:f[1],q:f[2],o:[f[3],f[4],f[5],f[6]],e:f[7]}})}catch(e){alert("Bank soal gagal dimuat. Pastikan file bank-soal.txt ada di repository.")}
 $("buat").disabled=false;$("masuk").disabled=false;
 try{$("nama").value=localStorage.getItem("tb_name")||""}catch(e){}
 const hh=location.hash.slice(1);if(/^[A-Za-z]{4}$/.test(hh))$("kode").value=hh.toUpperCase();
@@ -186,31 +211,44 @@ function watch(){onValue(R(),s=>{room=s.val();render()},err)}
 function render(){
   if(!room){show("lobby");return}
   const st=room.status;
+  if(st!=="lobby"&&sheetOpen)$("shDone").click();
   if(st==="lobby"){prev=st;shownQ=-1;fbFor=-1;wonSnd="";busy="";drawRoom();show("room")}
-  else if(st==="playing"){if(prev!=="playing")help={f:1,t:1,s:1,d:1};prev=st;drawGame();show("game");hostTick()}
+  else if(st==="playing"){if(prev!=="playing")rdy={f:0,t:0,d:0,s:0};prev=st;drawGame();show("game");hostTick()}
   else{prev=st;drawEnd();show("end")}
   reactions();
 }
 const parseTh=s=>new Set((s||"").split("~").filter(Boolean));
 const setCfg=p=>update(R("cfg"),p).catch(err),setTh=s=>setCfg({themes:[...s].join("~")});
-const openG=new Set(["0"]);
+const openG=new Set(["0"]);let sheetOpen=false;
 function pills(id,arr,on,fn,fmt){const el=$(id);el.innerHTML="";arr.forEach(v=>{const b=document.createElement("button");b.className="pill";b.textContent=fmt(v);b.setAttribute("aria-pressed",on(v)?"true":"false");b.onclick=()=>fn(v);el.appendChild(b)})}
 function taxo(){const m=new Map();bank.forEach(b=>{if(!m.has(b.m))m.set(b.m,new Map());const s=m.get(b.m);s.set(b.t,(s.get(b.t)||0)+1)});return m}
-function drawThemes(th){
-  const el=$("gh");el.innerHTML="";let gi=0;
+function renderSheet(){
+  const th=parseTh(room.cfg.themes),q=$("shq").value.trim().toLowerCase(),el=$("shl"),keep=el.scrollTop;el.innerHTML="";let gi=0;
   taxo().forEach((subs,main)=>{
-    const id=String(gi++),names=[...subs.keys()],sel=names.filter(n=>th.has(n)).length;
-    const d=document.createElement("details");d.className="grp";d.open=openG.has(id);d.ontoggle=()=>{d.open?openG.add(id):openG.delete(id)};
-    const s=document.createElement("summary");s.innerHTML=`<span>${esc(main)}</span><em>${sel}/${names.length}</em>`;d.appendChild(s);
+    const id=String(gi++),all=[...subs.keys()],names=q?all.filter(n=>n.toLowerCase().includes(q)||main.toLowerCase().includes(q)):all;
+    if(!names.length)return;
+    const sel=all.filter(n=>th.has(n)).length,d=document.createElement("details");d.className="grp";d.open=q?true:openG.has(id);
+    d.ontoggle=()=>{if(!q)d.open?openG.add(id):openG.delete(id)};
+    const s=document.createElement("summary");s.innerHTML=`<span>${esc(main)}</span><em>${sel}/${all.length}</em>`;d.appendChild(s);
     const body=document.createElement("div");body.className="gb";
-    const all=document.createElement("button");all.className="link";all.textContent=sel===names.length?"Kosongkan grup":"Pilih semua";
-    all.onclick=()=>{const n=new Set(th);if(sel===names.length){names.forEach(x=>n.delete(x));if(!n.size)return}else names.forEach(x=>n.add(x));setTh(n)};body.appendChild(all);
+    const row=document.createElement("div");row.className="qrow";row.style.margin="0 0 8px";
+    const a1=document.createElement("button");a1.className="pill s";a1.textContent="Semua";a1.onclick=()=>setTh(new Set([...th,...names]));
+    const b1=document.createElement("button");b1.className="pill s";b1.textContent="Kosongkan";b1.onclick=()=>{const n=new Set(th);names.forEach(x=>n.delete(x));setTh(n)};
+    row.append(a1,b1);body.appendChild(row);
     const p=document.createElement("div");p.className="pills";
-    names.forEach(nm=>{const b=document.createElement("button");b.className="pill";b.textContent=`${nm} · ${subs.get(nm)}`;b.setAttribute("aria-pressed",th.has(nm)?"true":"false");b.onclick=()=>{const n=new Set(th);if(n.has(nm)){if(n.size>1)n.delete(nm)}else n.add(nm);setTh(n)};p.appendChild(b)});
-    body.appendChild(p);d.appendChild(body);el.appendChild(d)})
+    names.forEach(nm=>{const x=document.createElement("button");x.className="pill s";x.innerHTML=`${esc(nm)}<small>${subs.get(nm)}</small>`;x.setAttribute("aria-pressed",th.has(nm)?"true":"false");x.onclick=()=>{const n=new Set(th);n.has(nm)?n.delete(nm):n.add(nm);setTh(n)};p.appendChild(x)});
+    body.appendChild(p);d.appendChild(body);el.appendChild(d)});
+  if(!el.children.length)el.innerHTML='<p class="hint" style="text-align:center;margin-top:30px">Tidak ada subtema yang cocok.</p>';
+  el.scrollTop=keep;
+  $("shs").textContent=`${th.size} subtema dipilih · ${bank.filter(b=>th.has(b.t)).length} soal`;
 }
-$("ta").onclick=()=>isHost()&&setTh(new Set(SUBS()));
-$("tr").onclick=()=>isHost()&&setTh(new Set(shuf(SUBS()).slice(0,6)));
+$("openSheet").onclick=()=>{if(!isHost())return;sheetOpen=true;$("sheet").classList.remove("hidden");document.body.style.overflow="hidden";renderSheet()};
+$("shDone").onclick=()=>{sheetOpen=false;$("sheet").classList.add("hidden");document.body.style.overflow=""};
+$("shq").oninput=()=>renderSheet();
+$("sAll").onclick=()=>setTh(new Set(SUBS()));
+$("sNone").onclick=()=>setTh(new Set());
+$("sRand").onclick=()=>setTh(new Set(shuf(SUBS()).slice(0,8)));
+$("sOpen").onclick=()=>{const t=$("sOpen");if(t.dataset.o==="1"){openG.clear();t.dataset.o="0";t.textContent="Buka semua"}else{for(let i=0;i<taxo().size;i++)openG.add(String(i));t.dataset.o="1";t.textContent="Tutup semua"}renderSheet()};
 function drawRoom(){
   const c=room.cfg,ps=plist(),host=isHost(),th=parseTh(c.themes),total=bank.filter(b=>th.has(b.t)).length;
   $("room").classList.toggle("ro",!host);
@@ -220,39 +258,58 @@ function drawRoom(){
     $("gm").innerHTML="";MODES.forEach(m=>{const b=document.createElement("button");b.className="mode";b.innerHTML=`<span>${m[2]}</span>${m[1]}`;b.setAttribute("aria-pressed",m[0]===c.mode?"true":"false");b.onclick=()=>setCfg({mode:m[0]});$("gm").appendChild(b)});
     pills("gt",[10,15,20,30],v=>c.time===v,v=>setCfg({time:v}),v=>v+" dtk");
     pills("gn",[5,10,20,30,50,100,9999],v=>c.n===v,v=>setCfg({n:v}),v=>v>=9999?"Semua":v);
-    drawThemes(th)}
+    if(document.activeElement!==$("tIn"))$("tIn").value=[10,15,20,30].includes(c.time)?"":c.time;
+    if(document.activeElement!==$("nIn"))$("nIn").value=[5,10,20,30,50,100,9999].includes(c.n)?"":(c.n||"");
+    if(sheetOpen)renderSheet()}
   const mn=MODES.find(m=>m[0]===c.mode)[1];
   $("mdesc").textContent=host?MD[c.mode]:`Mode ${mn} · ${c.time} detik · ${c.n>=9999?"semua":c.n} soal · ${th.size} subtema. Host yang mengatur.`;
-  $("avail").textContent=`${th.size} subtema · ${total} soal`;
-  const ok=c.mode==="tim"?ps.length===4:ps.length>=2;
-  $("mulai").style.display=host?"":"none";$("mulai").disabled=!ok;
-  $("why").textContent=host?(ok?"":(c.mode==="tim"?"Mode 2v2 butuh 4 pemain.":"Butuh minimal 2 pemain.")):"Menunggu host memulai game…";
+  $("avail").textContent=th.size?`${th.size} subtema dipilih · ${total} soal`:"Belum ada subtema dipilih";
+  const need=c.mode==="tim"?ps.length!==4:ps.length<2;
+  $("mulai").style.display=host?"":"none";$("mulai").disabled=need||total===0;
+  $("why").textContent=host?(total===0?"Pilih minimal satu subtema.":need?(c.mode==="tim"?"Mode 2v2 butuh 4 pemain.":"Butuh minimal 2 pemain."):""):"Menunggu host memulai game…";
 }
+const cust=(id,lo,hi,key)=>{$(id).onchange=()=>{if(!isHost())return;const v=Math.round(+$(id).value);if(!v)return;setCfg({[key]:Math.min(hi,Math.max(lo,v))})}};
+cust("tIn",5,120,"time");cust("nIn",1,500,"n");
 $("mulai").onclick=async()=>{try{const c=room.cfg,th=parseTh(c.themes);let ids=shuf(bank.map((b,i)=>i).filter(i=>th.has(bank[i].t)));if(c.n<9999)ids=ids.slice(0,c.n);if(!ids.length)return alert("Tidak ada soal untuk tema ini");const s=now();await update(R(),{stats:null,answers:null,ext:null,game:{qi:0,qids:ids.join(","),perms:ids.map(()=>shuf([0,1,2,3]).join("")).join(","),phase:"q",s,endAt:s+c.time*1000},status:"playing"})}catch(e){err(e)}};
 function drawGame(){
-  const g=room.game,c=room.cfg,ids=g.qids.split(","),perms=g.perms.split(","),Q=bank[+ids[g.qi]],ps=plist(),ans=(room.answers||{})[g.qi]||{},st=room.stats||{},rev=g.phase==="r";
+  const g=room.game,c=room.cfg,ids=g.qids.split(","),perms=g.perms.split(","),Q=bank[+ids[g.qi]],ps=plist(),ans=(room.answers||{})[g.qi]||{},st=room.stats||{},rev=g.phase==="r",host=isHost();
   mine=ans[uid]||null;
-  if(shownQ!==g.qi){shownQ=g.qi;dbl=false;$("hd").classList.remove("on");$("fb").textContent="";$("ex").textContent="";$("no").textContent=`${g.qi+1} / ${ids.length}`;$("th").textContent=Q.t;$("q").textContent=Q.q;$("opts").innerHTML=perms[g.qi].split("").map((i,k)=>`<button class="opt" data-i="${i}"><i>${"ABCD"[k]}</i><span>${esc(Q.o[+i])}</span></button>`).join("");[...$("opts").children].forEach(b=>b.onclick=()=>pick(+b.dataset.i))}
-  [...$("opts").children].forEach(b=>{const i=+b.dataset.i;b.disabled=!!mine||rev;b.classList.toggle("ok",rev&&i===0);b.classList.toggle("no",rev&&!!mine&&mine.c===i&&i!==0);b.classList.toggle("sel",!!mine&&!rev&&mine.c===i)});
-  if(rev){const me=st[uid]||{},ok=!!mine&&mine.c===0;$("fb").textContent=mine&&mine.c===9?"Soal dilewati":ok?`Benar! +${me.g} poin`+(me.k>=3?` · 🔥 ${me.k} beruntun`:""):(mine?"Belum tepat":"Waktu habis");$("fb").style.color=ok?"var(--oki)":"var(--noi)";$("ex").textContent=Q.e||"";if(fbFor!==g.qi){fbFor=g.qi;snd(ok?"ok":mine&&mine.c===9?"skill":"no")}}
-  $("h5").disabled=!help.f||!!mine||rev;$("ht").disabled=!help.t||rev;$("hd").disabled=!help.d||!!mine||rev;$("hs").disabled=!help.s||!!mine||rev;
+  if(shownQ!==g.qi){shownQ=g.qi;pending=null;dbl=false;$("hd").classList.remove("on");$("fb").textContent="";$("ex").textContent="";$("no").textContent=`${g.qi+1} / ${ids.length}`;$("th").textContent=Q.t;$("q").textContent=Q.q;$("opts").innerHTML=perms[g.qi].split("").map((i,k)=>`<button class="opt" data-i="${i}"><i>${"ABCD"[k]}</i><span>${esc(Q.o[+i])}</span></button>`).join("");[...$("opts").children].forEach(b=>b.onclick=()=>choose(+b.dataset.i))}
+  const live=!mine&&!rev&&!g.pause;
+  [...$("opts").children].forEach(b=>{const i=+b.dataset.i;b.disabled=!live;b.classList.toggle("ok",rev&&i===0);b.classList.toggle("no",rev&&!!mine&&mine.c===i&&i!==0);b.classList.toggle("sel",!rev&&(mine?mine.c===i:pending===i))});
+  $("lock").style.display=rev?"none":"";$("lock").disabled=!(live&&pending!==null);$("lock").textContent=mine?"Jawaban terkunci ✓":"Kunci jawaban";
+  if(!rev){$("fb").style.color="var(--mute)";$("fb").textContent=mine?(mine.c===9?"Soal dilewati. Menunggu pemain lain…":"Jawaban terkunci. Menunggu pemain lain…"):(dbl?"Poin ×2 aktif untuk soal ini!":(pending!==null?"Ganti pilihan kapan saja, lalu tekan Kunci jawaban.":""))}
+  else{const me=st[uid]||{},ok=!!mine&&mine.c===0;$("fb").textContent=mine&&mine.c===9?"Soal dilewati":ok?`Benar! +${me.g} poin`+(me.k>=3?` · 🔥 ${me.k} beruntun`:""):(mine?"Belum tepat":"Waktu habis");$("fb").style.color=ok?"var(--oki)":"var(--noi)";$("ex").textContent=Q.e||"";if(fbFor!==g.qi){fbFor=g.qi;snd(ok?"ok":mine&&mine.c===9?"skill":"no")}}
+  [["h5","f"],["ht","t"],["hd","d"],["hs","s"]].forEach(([id,k])=>{const wait=Math.max(0,rdy[k]-g.qi),b=$(id);b.querySelector(".cd").textContent=wait?`⏳ ${wait} soal`:"siap";b.disabled=!!wait||(k==="t"?rev||!!g.pause:!live)});
+  $("hd").classList.toggle("on",dbl);
+  $("pz").classList.toggle("hidden",!host);$("pz").textContent=g.pause?"Lanjut":"Jeda";
+  $("pov").classList.toggle("hidden",!g.pause);$("rs").style.display=host?"":"none";$("povt").textContent=host?"Tekan Lanjutkan kalau semua sudah siap.":"Menunggu host melanjutkan…";
   const sum=f=>ps.reduce((s,p,i)=>s+(f(i)?(st[p.id]?.s||0):0),0);let h="";
   if(c.mode==="bareng")h+=`<div class="pl all"><b>${sum(()=>1)}</b>Skor bersama</div>`;
   if(c.mode==="tim")h+=[0,1].map(t=>`<div class="pl span2"><b>${sum(i=>i%2===t)}</b>Tim ${"AB"[t]}</div>`).join("");
   ps.forEach(p=>{const s=st[p.id]||{},d=!!ans[p.id]&&!rev;h+=`<div class="pl${d?" done":""}"><b>${s.s||0}</b>${esc(p.name)}${d?" ✓":""}${s.k>=2?" 🔥"+s.k:""}</div>`});
   $("score").style.gridTemplateColumns="repeat("+Math.max(2,ps.length)+",1fr)";$("score").innerHTML=h;
 }
-setInterval(()=>{if(!room||room.status!=="playing")return;const g=room.game,t=room.cfg.time*1000,l=Math.max(0,g.endAt-now());if(g.phase==="q"){$("tm").textContent=Math.ceil(l/1000)+" dtk";$("tb").style.width=Math.min(100,l/t*100)+"%"}else{$("tm").textContent="Selesai";$("tb").style.width="0%"}},250);
-async function pick(c){if(mine||!room||room.game.phase!=="q")return;const g=room.game;mine={c};await set(R(`answers/${g.qi}/${uid}`),{c,l:Math.max(0,Math.round((g.endAt-now())/1000)),d:dbl}).catch(err)}
-$("h5").onclick=()=>{if(!help.f||mine||room.game.phase!=="q")return;help.f=0;snd("skill");let n=0;[...$("opts").children].forEach(b=>{if(+b.dataset.i!==0&&n<2){b.style.visibility="hidden";n++}});drawGame()};
-$("ht").onclick=()=>{if(!help.t||room.game.phase!=="q")return;help.t=0;snd("skill");set(R(`ext/${room.game.qi}/${uid}`),true).catch(err);drawGame()};
-$("hd").onclick=()=>{if(!help.d||mine||room.game.phase!=="q")return;help.d=0;dbl=true;$("hd").classList.add("on");$("fb").style.color="var(--ink)";$("fb").textContent="Poin ×2 aktif untuk soal ini!";snd("skill");drawGame()};
-$("hs").onclick=()=>{if(!help.s||mine||room.game.phase!=="q")return;help.s=0;snd("skill");pick(9)};
+function choose(i){if(mine||!room||room.game.phase!=="q"||room.game.pause)return;pending=i;drawGame()}
+$("lock").onclick=()=>{if(pending!==null)pick(pending)};
+setInterval(()=>{if(!room||room.status!=="playing")return;const g=room.game,t=room.cfg.time*1000,l=Math.max(0,g.endAt-(g.pause||now()));
+  if(g.phase==="q"){$("tm").textContent=g.pause?"Jeda":Math.ceil(l/1000)+" dtk";$("tb").style.width=Math.min(100,l/t*100)+"%";if(l<=0&&!g.pause&&!mine&&pending!==null)pick(pending)}
+  else{$("tm").textContent="Selesai";$("tb").style.width="0%"}},250);
+async function pick(c){if(mine||!room||room.game.phase!=="q"||room.game.pause)return;const g=room.game;mine={c};pending=null;await set(R(`answers/${g.qi}/${uid}`),{c,l:Math.max(0,Math.round((g.endAt-now())/1000)),d:dbl}).catch(err)}
+const use=k=>{rdy[k]=room.game.qi+CD[k]+1};
+const can=k=>{const g=room.game;return g.phase==="q"&&!g.pause&&rdy[k]<=g.qi};
+$("h5").onclick=()=>{if(!can("f")||mine)return;use("f");snd("skill");let n=0;[...$("opts").children].forEach(b=>{if(+b.dataset.i!==0&&n<2){b.style.visibility="hidden";if(pending===+b.dataset.i)pending=null;n++}});drawGame()};
+$("ht").onclick=()=>{if(!can("t"))return;use("t");snd("skill");set(R(`ext/${room.game.qi}/${uid}`),true).catch(err);drawGame()};
+$("hd").onclick=()=>{if(!can("d")||mine)return;use("d");dbl=true;snd("skill");drawGame()};
+$("hs").onclick=()=>{if(!can("s")||mine)return;use("s");snd("skill");pick(9)};
+$("pz").onclick=()=>{if(!isHost()||room.game.pause)return;update(R("game"),{pause:now()}).catch(err)};
+$("rs").onclick=()=>{const g=room.game;if(!isHost()||!g.pause)return;const dd=now()-g.pause;update(R("game"),{pause:null,s:g.s+dd,endAt:g.endAt+dd,rAt:g.rAt?g.rAt+dd:null}).catch(err)};
 function hostTick(){
   clearTimeout(ht);if(!isHost()||room.status!=="playing")return;
   const g=room.game,c=room.cfg,ps=plist();
+  if(g.pause)return;
   if(g.phase==="q"){const ext=Object.keys((room.ext||{})[g.qi]||{}).length,want=g.s+c.time*1000+ext*10000;if(g.endAt!==want){update(R("game"),{endAt:want}).catch(err);return}
-    const n=Object.keys((room.answers||{})[g.qi]||{}).length,d=g.endAt-now();if(n>=ps.length||d<=0)reveal();else ht=setTimeout(hostTick,Math.min(d,1000))}
+    const n=Object.keys((room.answers||{})[g.qi]||{}).length,d=g.endAt+1500-now();if(n>=ps.length||d<=0)reveal();else ht=setTimeout(hostTick,Math.min(d,1000))}
   else{const d=g.rAt+4000-now();if(d<=0)next();else ht=setTimeout(hostTick,d)}
 }
 async function reveal(){
