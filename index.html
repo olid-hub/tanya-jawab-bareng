@@ -279,7 +279,7 @@ function drawGame(){
   [...$("opts").children].forEach(b=>{const i=+b.dataset.i;b.disabled=!live;b.classList.toggle("ok",rev&&i===0);b.classList.toggle("no",rev&&!!mine&&mine.c===i&&i!==0);b.classList.toggle("sel",!rev&&(mine?mine.c===i:pending===i))});
   $("lock").style.display=rev?"none":"";$("lock").disabled=!(live&&pending!==null);$("lock").textContent=mine?"Jawaban terkunci ✓":"Kunci jawaban";
   if(!rev){$("fb").style.color="var(--mute)";$("fb").textContent=mine?(mine.c===9?"Soal dilewati. Menunggu pemain lain…":"Jawaban terkunci. Menunggu pemain lain…"):(dbl?"Poin ×2 aktif untuk soal ini!":(pending!==null?"Ganti pilihan kapan saja, lalu tekan Kunci jawaban.":""))}
-  else{const me=st[uid]||{},ok=!!mine&&mine.c===0;$("fb").textContent=mine&&mine.c===9?"Soal dilewati":ok?`Benar! +${me.g} poin`+(me.k>=3?` · 🔥 ${me.k} beruntun`:""):(mine?"Belum tepat":"Waktu habis");$("fb").style.color=ok?"var(--oki)":"var(--noi)";$("ex").textContent=Q.e||"";if(fbFor!==g.qi){fbFor=g.qi;snd(ok?"ok":mine&&mine.c===9?"skill":"no")}}
+  else{const me=st[uid]||{},ok=!!mine&&mine.c===0;$("fb").textContent=mine&&mine.c===9?"Soal dilewati":ok?`Benar! +${me.g} poin`+(me.k>=3?` · 🔥 ${me.k} beruntun`:""):(mine?"Belum tepat":"Waktu habis");$("fb").style.color=ok?"var(--oki)":"var(--noi)";$("ex").textContent=(Q.e||"")+" (ID soal #"+ids[g.qi]+")";if(fbFor!==g.qi){fbFor=g.qi;snd(ok?"ok":mine&&mine.c===9?"skill":"no")}}
   [["h5","f"],["ht","t"],["hd","d"],["hs","s"]].forEach(([id,k])=>{const wait=Math.max(0,rdy[k]-g.qi),b=$(id);b.querySelector(".cd").textContent=wait?`⏳ ${wait} soal`:"siap";b.disabled=!!wait||(k==="t"?rev||!!g.pause:!live)});
   $("hd").classList.toggle("on",dbl);
   $("pz").classList.toggle("hidden",!host);$("pz").textContent=g.pause?"Lanjut":"Jeda";

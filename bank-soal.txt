@@ -128,7 +128,7 @@
 🌏 Umum & Geografi|Gunung, Pulau & Alam|Ibu kota Provinsi Papua Selatan adalah…|Merauke|Jayapura|Nabire|Biak|Merauke ditetapkan sebagai ibu kota Provinsi Papua Selatan.
 🌏 Umum & Geografi|Gunung, Pulau & Alam|Gunung Kerinci berada di kawasan Taman Nasional…|Kerinci Seblat|Gunung Leuser|Bukit Barisan Selatan|Way Kambas|Gunung Kerinci berada dalam kawasan Taman Nasional Kerinci Seblat.
 🌏 Umum & Geografi|Gunung, Pulau & Alam|Taman Nasional Ujung Kulon terkenal sebagai habitat terakhir badak…|Jawa|Sumatra|Putih|Hitam|Badak Jawa masih bertahan di kawasan Ujung Kulon.
-🌏 Umum & Geografi|Gunung, Pulau & Alam|Taman Nasional Komodo melindungi satwa komodo terutama di pulau Komodo, Rinca, dan…|Padar|Nias|Bangka|Belitung|Pulau Padar merupakan salah satu pulau utama dalam Taman Nasional Komodo.
+🌏 Umum & Geografi|Gunung, Pulau & Alam|Taman Nasional Komodo mencakup pulau Komodo, Rinca, dan…|Padar|Nias|Bangka|Belitung|Pulau Padar merupakan salah satu pulau utama dalam Taman Nasional Komodo.
 🌏 Umum & Geografi|Ibu Kota & Julukan Kota|Ibu kota Provinsi Jawa Barat adalah…|Bandung|Bogor|Cirebon|Bekasi|Bandung dijuluki Kota Kembang.
 🌏 Umum & Geografi|Ibu Kota & Julukan Kota|Ibu kota Provinsi Jawa Tengah adalah…|Semarang|Solo|Magelang|Tegal|Semarang adalah kota pelabuhan.
 🌏 Umum & Geografi|Ibu Kota & Julukan Kota|Ibu kota Provinsi Jawa Timur adalah…|Surabaya|Malang|Kediri|Madiun|Surabaya dijuluki Kota Pahlawan.
@@ -205,7 +205,7 @@
 🌏 Umum & Geografi|Alam Dunia|Negara terluas di dunia adalah…|Rusia|Kanada|China|Amerika Serikat|Rusia membentang di Eropa dan Asia.
 🌏 Umum & Geografi|Alam Dunia|Negara terkecil di dunia adalah…|Vatikan|Monako|Nauru|San Marino|Vatikan berada di dalam kota Roma.
 🌏 Umum & Geografi|Alam Dunia|Gurun panas terbesar di dunia adalah…|Sahara|Gobi|Kalahari|Atacama|Sahara berada di Afrika Utara.
-🌏 Umum & Geografi|Alam Dunia|Dua sungai yang paling sering diperdebatkan sebagai sungai terpanjang di dunia adalah Nil dan…|Amazon|Nil|Yangtze|Mississippi|Nil dan Amazon sama-sama disebut sebagai sungai terpanjang, bergantung pada metode pengukuran dan penetapan sumbernya.
+🌏 Umum & Geografi|Alam Dunia|Dua sungai yang paling sering diperdebatkan sebagai sungai terpanjang di dunia adalah Nil dan…|Amazon|Kongo|Yangtze|Mississippi|Nil dan Amazon sama-sama disebut sebagai sungai terpanjang, bergantung pada metode pengukuran dan penetapan sumbernya.
 🌏 Umum & Geografi|Alam Dunia|Benua yang tidak memiliki penduduk tetap adalah…|Antartika|Australia|Eropa|Amerika Selatan|Antartika hanya dihuni peneliti.
 🌏 Umum & Geografi|Alam Dunia|Benua terkecil berdasarkan luas daratan adalah…|Australia|Eropa|Antartika|Amerika Selatan|Australia merupakan benua terkecil dalam pembagian tujuh benua.
 🌏 Umum & Geografi|Alam Dunia|Pegunungan terpanjang di daratan dunia adalah…|Andes|Himalaya|Alpen|Rocky Mountains|Pegunungan Andes membentang di sepanjang sisi barat Amerika Selatan.
@@ -220,7 +220,7 @@
 🌏 Umum & Geografi|Alam Dunia|Negara yang memiliki kota suci Mekkah dan Madinah adalah…|Arab Saudi|Yordania|Mesir|Iran|Mekkah dan Madinah berada di wilayah Arab Saudi.
 🌏 Umum & Geografi|Alam Dunia|Kota Istanbul berada di dua benua, yaitu Eropa dan…|Asia|Afrika|Amerika|Australia|Selat Bosporus memisahkan bagian Eropa dan Asia di Istanbul.
 🌏 Umum & Geografi|Alam Dunia|Gunung tertinggi di Afrika adalah…|Kilimanjaro|Kenya|Elgon|Atlas|Kilimanjaro berada di Tanzania.
-🌏 Umum & Geografi|Alam Dunia|Gurun terbesar di Asia adalah…|Gurun Gobi|Gurun Sahara|Gurun Kalahari|Gurun Atacama|Gurun Gobi terletak di Mongolia dan China.
+🌏 Umum & Geografi|Alam Dunia|Gurun terbesar di Asia berdasarkan luas adalah…|Gurun Arab|Gurun Gobi|Gurun Thar|Gurun Karakum|Gurun Arab seluas sekitar 2,3 juta km persegi. Gurun Gobi sekitar 1,3 juta km persegi menjadi yang kedua.
 🌏 Umum & Geografi|Landmark Dunia|Air terjun tertinggi di dunia, Angel Falls, berada di negara…|Venezuela|Brasil|Amerika Serikat|Zambia|Angel Falls tingginya hampir satu kilometer.
 🌏 Umum & Geografi|Landmark Dunia|Terusan yang menghubungkan Laut Merah dan Laut Tengah adalah…|Terusan Suez|Terusan Panama|Terusan Kiel|Terusan Erie|Terusan Suez berada di Mesir.
 🌏 Umum & Geografi|Landmark Dunia|Terusan yang menghubungkan Samudra Atlantik dan Pasifik adalah…|Terusan Panama|Terusan Suez|Terusan Kiel|Terusan Volga|Terusan Panama dibuka tahun 1914.
@@ -372,7 +372,7 @@
 📜 Sejarah & Tokoh|Masa Kolonial|Janji Jepang untuk memberikan kemerdekaan kepada Indonesia diumumkan oleh Perdana Menteri…|Kuniaki Koiso|Hideki Tojo|Hirohito|Fumimaro Konoe|Janji Koiso diumumkan pada 7 September 1944.
 📜 Sejarah & Tokoh|Masa Kolonial|Tokoh yang mengusulkan agar proklamasi segera dilaksanakan setelah Jepang menyerah adalah…|Golongan muda|Pemerintah Hindia Belanda|Tentara Sekutu|VOC|Golongan muda mendesak agar kemerdekaan tidak dianggap sebagai hadiah Jepang.
 📜 Sejarah & Tokoh|Masa Kolonial|Perumusan teks proklamasi dilakukan di rumah seorang perwira Angkatan Laut Jepang bernama…|Laksamana Tadashi Maeda|Jenderal Terauchi|Kuniaki Koiso|Hideki Tojo|Rumah Laksamana Maeda menjadi tempat perumusan teks proklamasi.
-📜 Sejarah & Tokoh|Masa Kolonial|Perjanjian Linggarjati antara Indonesia dan Belanda ditandatangani pada tahun…|1946|1945|1948|1949|Perjanjian Linggarjati dirundingkan pada 1946 dan ditandatangani pada Maret 1947.
+📜 Sejarah & Tokoh|Masa Kolonial|Naskah Perjanjian Linggarjati diparaf oleh kedua pihak pada tahun…|1946|1945|1948|1949|Naskah diparaf pada 15 November 1946 dan baru ditandatangani resmi pada 25 Maret 1947.
 📜 Sejarah & Tokoh|Masa Kolonial|Agresi Militer Belanda I terjadi pada tahun…|1947|1945|1948|1949|Agresi Militer Belanda I dimulai pada Juli 1947.
 📜 Sejarah & Tokoh|Masa Kolonial|Agresi Militer Belanda II dimulai pada tanggal…|19 Desember 1948|17 Agustus 1945|10 November 1945|1 Maret 1949|Belanda menyerang Yogyakarta pada 19 Desember 1948.
 📜 Sejarah & Tokoh|Masa Kolonial|Yogyakarta menjadi ibu kota sementara Republik Indonesia setelah…|Jakarta diduduki kembali oleh Belanda|Perang Diponegoro|Pembentukan VOC|Konferensi Asia-Afrika|Pemerintah RI pindah ke Yogyakarta pada awal 1946 karena situasi keamanan di Jakarta.
@@ -673,7 +673,7 @@
 📜 Sejarah & Tokoh|Pendiri & Tokoh Bangsa|Tokoh nasional yang mendirikan Masyumi dan pernah menjadi perdana menteri Indonesia adalah…|Mohammad Natsir|Sutan Sjahrir|Tan Malaka|Amir Sjarifuddin|Mohammad Natsir pernah menjabat sebagai perdana menteri pada 1950–1951.
 📜 Sejarah & Tokoh|Pendiri & Tokoh Bangsa|Tokoh yang dikenal sebagai salah satu perumus Piagam Jakarta adalah…|Mohammad Yamin|Ki Hajar Dewantara|R.A. Kartini|W.R. Supratman|Mohammad Yamin terlibat dalam Panitia Sembilan yang merumuskan Piagam Jakarta.
 📜 Sejarah & Tokoh|Pendiri & Tokoh Bangsa|Tokoh yang dikenal sebagai Bapak Pers Indonesia dan mendirikan Medan Prijaji bernama…|Tirto Adhi Soerjo|Ki Hajar Dewantara|Douwes Dekker|W.R. Supratman|Tirto Adhi Soerjo dikenal sebagai pelopor pers nasional.
-📜 Sejarah & Tokoh|Pendiri & Tokoh Bangsa|Tokoh pergerakan nasional yang mendirikan Partai Komunis Indonesia bersama tokoh-tokoh lain dan menulis banyak karya politik adalah…|Tan Malaka|Mohammad Hatta|Sutan Sjahrir|Ki Hajar Dewantara|Tan Malaka merupakan tokoh kiri dan penulis politik pada masa pergerakan.
+📜 Sejarah & Tokoh|Pendiri & Tokoh Bangsa|Tokoh pergerakan nasional yang pernah memimpin PKI dan kemudian mendirikan Partai Murba adalah…|Tan Malaka|Mohammad Hatta|Sutan Sjahrir|Ki Hajar Dewantara|Tan Malaka adalah tokoh kiri dan penulis politik yang mendirikan Partai Murba tahun 1948.
 📜 Sejarah & Tokoh|Pendiri & Tokoh Bangsa|Tokoh perempuan Indonesia yang dikenal sebagai pelopor gerakan perempuan dan pendiri sekolah untuk perempuan adalah…|R.A. Kartini|Martha Christina Tiahahu|Malahayati|Nyi Ageng Serang|Surat-surat Kartini kemudian dibukukan dalam Habis Gelap Terbitlah Terang.
 📜 Sejarah & Tokoh|Pendiri & Tokoh Bangsa|Pendiri perusahaan penerbangan nasional yang bernama Garuda Indonesia bukan satu orang, tetapi perusahaan tersebut mulai beroperasi pada tahun…|1949|1945|1955|1965|Garuda Indonesia memulai penerbangan perdana pada 1949.
 📜 Sejarah & Tokoh|Pendiri & Tokoh Bangsa|Tokoh yang dikenal sebagai pendiri perusahaan teknologi Bukalapak bersama rekannya adalah…|Achmad Zaky|Nadiem Makarim|William Tanuwijaya|Ferry Unardi|Achmad Zaky merupakan salah satu pendiri Bukalapak.
@@ -720,12 +720,12 @@
 📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Laksamana perempuan dari Aceh yang dikenal dalam sejarah maritim adalah…|Keumalahayati|Cut Nyak Dien|Martha Christina Tiahahu|Rasuna Said|Keumalahayati dikenal sebagai laksamana dari Kesultanan Aceh.
 📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Raja dari Kesultanan Ternate yang menentang dominasi Portugis adalah…|Sultan Baabullah|Sultan Agung|Sultan Hasanuddin|Sultan Iskandar Muda|Sultan Baabullah berhasil mengusir Portugis dari Ternate pada 1575.
 📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Tokoh nasional yang dikenal sebagai pencetus konsep negara integralistik dalam sidang BPUPKI adalah…|Soepomo|Mohammad Yamin|Soekarno|Mohammad Hatta|Soepomo menyampaikan gagasan negara integralistik dalam sidang BPUPKI.
-📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Ilmuwan Indonesia yang dikenal atas kontribusinya pada teknologi penguatan beton dan struktur adalah…|Tjokorda Raka Sukawati|B.J. Habibie|Samarinda|Raden Saleh|Tjokorda Raka Sukawati dikenal sebagai penemu teknik konstruksi Sosrobahu.
+📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Penemu teknik konstruksi Sosrobahu untuk membangun jalan layang adalah…|Tjokorda Raka Sukawati|B.J. Habibie|Warsito Purwo Taruno|Raden Saleh|Tjokorda Raka Sukawati dikenal sebagai penemu teknik konstruksi Sosrobahu.
 📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Teknik konstruksi jalan layang Sosrobahu dikembangkan oleh…|Tjokorda Raka Sukawati|B.J. Habibie|Sutami|Djuanda Kartawidjaja|Sosrobahu memungkinkan bagian jalan layang diputar pada proses konstruksi.
 📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Astronaut perempuan Indonesia yang pernah terpilih sebagai kandidat misi pesawat ulang-alik NASA adalah…|Pratiwi Sudarmono|Hasri Ainun Habibie|Susi Susanti|Tri Rismaharini|Pratiwi Sudarmono terpilih sebagai payload specialist untuk misi NASA pada 1980-an, tetapi tidak terbang.
 📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Atlet bulu tangkis Indonesia yang meraih emas tunggal putri Olimpiade Barcelona 1992 adalah…|Susi Susanti|Mia Audina|Greysia Polii|Maria Kristin|Susi Susanti meraih medali emas Olimpiade pertama Indonesia pada 1992.
 📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Atlet bulu tangkis Indonesia yang meraih emas tunggal putra Olimpiade Barcelona 1992 adalah…|Alan Budikusuma|Taufik Hidayat|Hendra Setiawan|Rudy Hartono|Alan Budikusuma memenangkan final tunggal putra pada Olimpiade 1992.
-📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Atlet angkat besi Indonesia yang meraih medali pertama Indonesia di Olimpiade 2000 adalah…|Lisa Rumbewas|Susi Susanti|Raema Lisa Rumbewas|Liliyana Natsir|Lisa Rumbewas meraih perak pada Olimpiade Sydney 2000.
+📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Atlet angkat besi Indonesia peraih medali perak kelas 48 kg di Olimpiade Sydney 2000 adalah…|Raema Lisa Rumbewas|Winarni Binti Slamet|Susi Susanti|Liliyana Natsir|Lisa Rumbewas meraih perak di Sydney 2000 dan Athena 2004, serta perunggu di Beijing 2008.
 📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Atlet bulu tangkis Indonesia yang dijuluki Butet adalah…|Liliyana Natsir|Greysia Polii|Apriyani Rahayu|Susi Susanti|Liliyana Natsir meraih emas Olimpiade Rio 2016 bersama Tontowi Ahmad.
 📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Atlet bulu tangkis yang meraih emas ganda campuran Olimpiade Rio 2016 bersama Liliyana Natsir adalah…|Tontowi Ahmad|Hendra Setiawan|Kevin Sanjaya|Taufik Hidayat|Tontowi Ahmad dan Liliyana Natsir memenangkan final ganda campuran pada 2016.
 📜 Sejarah & Tokoh|Tokoh Inspiratif Indonesia|Tokoh yang mendirikan Traveloka bersama rekan-rekannya adalah…|Ferry Unardi|William Tanuwijaya|Achmad Zaky|Nadiem Makarim|Ferry Unardi merupakan salah satu pendiri Traveloka.
@@ -769,7 +769,7 @@
 📜 Sejarah & Tokoh|Mesin & Teknologi|Penemu kamera polaroid instan adalah…|Edwin Land|George Eastman|Louis Daguerre|Thomas Edison|Edwin Land memperkenalkan kamera Polaroid pada 1948.
 📜 Sejarah & Tokoh|Mesin & Teknologi|Proses fotografi permanen awal yang diperkenalkan Louis Daguerre disebut…|Daguerreotype|Cyanotype|Kodachrome|Polaroid|Daguerreotype menjadi salah satu proses fotografi awal yang praktis.
 📜 Sejarah & Tokoh|Mesin & Teknologi|Ilmuwan yang mengembangkan fotografi negatif-kertas dan proses calotype adalah…|William Henry Fox Talbot|Louis Daguerre|Edwin Land|George Eastman|Talbot mengembangkan proses negatif-positif pada abad ke-19.
-📜 Sejarah & Tokoh|Mesin & Teknologi|Penemu mesin jahit praktis yang dipatenkan pada abad ke-19 adalah…|Elias Howe|Isaac Singer|Henry Ford|James Watt|Elias Howe memperoleh paten penting untuk mesin jahit pada 1846.
+📜 Sejarah & Tokoh|Mesin & Teknologi|Penemu mesin jahit praktis yang dipatenkan pada abad ke-19 adalah…|Elias Howe|Levi Strauss|Henry Ford|James Watt|Elias Howe memperoleh paten penting untuk mesin jahit pada 1846.
 📜 Sejarah & Tokoh|Mesin & Teknologi|Tokoh yang mempopulerkan mesin jahit dengan merek Singer adalah…|Isaac Singer|Elias Howe|Walter Hunt|Samuel Colt|Isaac Singer mengembangkan dan memasarkan mesin jahit secara luas.
 📜 Sejarah & Tokoh|Mesin & Teknologi|Penemu mesin pendingin modern yang menggunakan kompresi uap adalah…|Jacob Perkins|Thomas Edison|Alexander Graham Bell|James Watt|Jacob Perkins menerima paten mesin pendingin kompresi uap pada 1834.
 📜 Sejarah & Tokoh|Mesin & Teknologi|Pengembang mesin bensin empat langkah yang dikenal sebagai siklus Otto adalah…|Nikolaus Otto|Rudolf Diesel|Karl Benz|James Watt|Nikolaus Otto mengembangkan mesin pembakaran dalam empat langkah yang dikenal sebagai siklus Otto.
@@ -888,7 +888,7 @@
 🎎 Budaya & Tradisi|Tari & Musik Daerah|Talempong merupakan alat musik tradisional dari…|Minangkabau|Papua|Bali|Maluku|Talempong berupa gong kecil yang dimainkan dengan dipukul.
 🎎 Budaya & Tradisi|Tari & Musik Daerah|Alat musik petik tradisional Sunda yang memiliki banyak dawai disebut…|Kecapi|Tifa|Rebana|Aramba|Kecapi sering mengiringi tembang Sunda.
 🎎 Budaya & Tradisi|Tari & Musik Daerah|Aramba merupakan alat musik tradisional dari…|Nias|Bali|Jawa Timur|Papua|Aramba adalah gong logam yang dimainkan dengan dipukul.
-🎎 Budaya & Tradisi|Tari & Musik Daerah|Alat musik tradisional yang terbuat dari bambu dan dimainkan dengan cara digesek dari Sunda dikenal sebagai…|Karinding|Saluang|Gambus|Serunai|Karinding menghasilkan bunyi dengan getaran lidah bambu dan rongga mulut.
+🎎 Budaya & Tradisi|Tari & Musik Daerah|Alat musik tradisional Sunda dari bambu yang dimainkan dengan menempelkannya di mulut sebagai resonator dan menjentik lidahnya adalah…|Karinding|Saluang|Gambus|Serunai|Karinding menghasilkan bunyi dengan getaran lidah bambu dan rongga mulut.
 🎎 Budaya & Tradisi|Tari & Musik Daerah|Tari Kecak berasal dari…|Bali|Aceh|Jawa Barat|Sulawesi Selatan|Tari Kecak menampilkan paduan suara penari yang mengucapkan cak berulang kali.
 🎎 Budaya & Tradisi|Tari & Musik Daerah|Tari Tor-Tor berasal dari masyarakat…|Batak|Minangkabau|Dayak|Asmat|Tari Tor-Tor sering ditampilkan dalam upacara adat Batak.
 🎎 Budaya & Tradisi|Tari & Musik Daerah|Tari Cakalele merupakan tarian perang tradisional dari…|Maluku|Jawa Tengah|Bali|Kalimantan Selatan|Cakalele menggambarkan keberanian para prajurit.
@@ -943,7 +943,7 @@
 🎎 Budaya & Tradisi|Legenda Asal-Usul|Upacara Yadnya Kasada berkaitan dengan legenda…|Roro Anteng dan Joko Seger|Malin Kundang|Putri Mandalika|Si Kancil|Masyarakat Tengger mengadakan Kasada di kawasan Gunung Bromo.
 🎎 Budaya & Tradisi|Legenda Asal-Usul|Tokoh yang dikenal sebagai pendekar dalam cerita rakyat Betawi adalah…|Si Pitung|Si Kancil|Bujang Katak|Lembu Suro|Si Pitung sering dijuluki Robin Hood dari Betawi dalam cerita populer.
 🎎 Budaya & Tradisi|Legenda Asal-Usul|Dalam cerita “Asal Usul Burung Cenderawasih”, burung tersebut terkenal karena…|Bulunya yang indah|Bisa hidup di bawah air|Memiliki tanduk emas|Tidak memiliki sayap|Cenderawasih dikenal sebagai burung surga dari Papua.
-🎎 Budaya & Tradisi|Legenda Asal-Usul|Tokoh yang menjadi raja dalam kisah Panji dan Sekartaji adalah…|Raja Kertamarta|Raja Purnawarman|Raja Mulawarman|Raja Hayam Wuruk|Kisah Panji berkembang dalam tradisi sastra dan pertunjukan Jawa.
+🎎 Budaya & Tradisi|Legenda Asal-Usul|Dalam cerita Keong Mas, ayah Dewi Candra Kirana yang menjadi raja Daha bernama…|Raja Kertamarta|Raja Purnawarman|Raja Mulawarman|Raja Hayam Wuruk|Kisah Panji berkembang dalam tradisi sastra dan pertunjukan Jawa.
 🎎 Budaya & Tradisi|Legenda Asal-Usul|Cerita Panji berasal dan berkembang dalam tradisi…|Jawa Timur dan Jawa|Papua|Maluku|Sumatra Utara|Siklus cerita Panji menyebar ke berbagai wilayah Asia Tenggara.
 🎎 Budaya & Tradisi|Legenda Asal-Usul|Dalam cerita “Batu Belah Batu Bertangkup”, tokoh ibu sangat sedih karena…|Anaknya tidak mematuhi pesan|Kehilangan mahkota|Kapalnya tenggelam|Rumahnya terbakar|Cerita ini dikenal di wilayah Melayu, termasuk Riau.
 🎎 Budaya & Tradisi|Legenda Asal-Usul|Cerita “Pak Belalang” dikenal sebagai cerita rakyat dari tradisi…|Melayu|Sunda|Toraja|Asmat|Pak Belalang terkenal karena kisah kecerdikannya yang sering berujung lucu.
@@ -968,7 +968,7 @@
 🎎 Budaya & Tradisi|Dongeng & Fabel|Legenda Putri Mandalika berasal dari…|Lombok|Bali|Jawa|Flores|Kisah ini terkait dengan tradisi Bau Nyale.
 🎎 Budaya & Tradisi|Dongeng & Fabel|Cerita Lutung Kasarung berasal dari…|Jawa Barat|Jawa Timur|Aceh|Bali|Kisah ini berasal dari tanah Sunda.
 🎎 Budaya & Tradisi|Dongeng & Fabel|Cerita Ande-Ande Lumut berkaitan dengan tokoh perempuan bernama…|Kleting Kuning|Dayang Sumbi|Nawang Wulan|Candra Kirana|Kleting Kuning menyamar dan akhirnya bertemu kembali dengan Panji Asmarabangun.
-🎎 Budaya & Tradisi|Dongeng & Fabel|Nama lain Panji Asmarabangun dalam cerita Ande-Ande Lumut adalah…|Ande-Ande Lumut|Bandung Bondowoso|Jaka Tarub|Raden Inu Kertapati|Ande-Ande Lumut merupakan penyamaran Panji dalam cerita tersebut.
+🎎 Budaya & Tradisi|Dongeng & Fabel|Nama lain Panji Asmarabangun dalam cerita Ande-Ande Lumut adalah…|Ande-Ande Lumut|Bandung Bondowoso|Jaka Tarub|Cindelaras|Ande-Ande Lumut merupakan penyamaran Panji dalam cerita tersebut.
 🎎 Budaya & Tradisi|Dongeng & Fabel|Dalam cerita Bawang Merah dan Bawang Putih, tokoh yang baik hati adalah…|Bawang Putih|Bawang Merah|Ibu tiri|Penyihir hutan|Bawang Putih digambarkan rajin, sabar, dan suka menolong.
 🎎 Budaya & Tradisi|Dongeng & Fabel|Tokoh antagonis dalam cerita Bawang Merah dan Bawang Putih adalah…|Bawang Merah|Bawang Putih|Pangeran|Nelayan|Bawang Merah dan ibunya digambarkan iri serta memperlakukan Bawang Putih dengan buruk.
 🎎 Budaya & Tradisi|Dongeng & Fabel|Dalam cerita Timun Mas, benda ajaib yang diberikan pertapa kepada Timun Mas digunakan untuk…|Menghindari kejaran raksasa|Menyembuhkan raja|Mengubah batu menjadi emas|Memanggil hujan|Benda-benda ajaib itu berubah menjadi rintangan bagi Buto Ijo.
@@ -1040,7 +1040,7 @@
 🎎 Budaya & Tradisi|Permainan Anak|Permainan tradisional “Cublak-cublak Suweng” dimainkan dengan lagu berbahasa…|Jawa|Sunda|Bugis|Batak|Lagu permainan ini menggunakan bahasa Jawa.
 🎎 Budaya & Tradisi|Permainan Anak|Permainan tradisional “Cingciripit” dikenal dari budaya…|Sunda|Minang|Bugis|Dayak|Cingciripit adalah permainan anak Sunda yang sering dipakai untuk menentukan pemain.
 🎎 Budaya & Tradisi|Permainan Anak|Permainan “Paciwit-ciwit lutung” merupakan permainan tradisional dari…|Sunda|Melayu|Toraja|Bali|Permainan ini biasanya dilakukan berkelompok sambil menyanyikan lagu daerah.
-🎎 Budaya & Tradisi|Permainan Anak|Permainan tradisional dari Bali yang menggunakan janur atau daun kelapa sebagai bahan anyaman adalah…|Seni membuat ketupat atau tipat|Pacu jalur|Balogo|Engklek|Anyaman janur digunakan untuk membuat wadah ketupat dalam tradisi Bali dan wilayah lain.
+🎎 Budaya & Tradisi|Permainan Anak|Ketupat dalam bahasa Bali disebut…|Tipat|Lawar|Sate lilit|Betutu|Tipat dibuat dari beras yang dibungkus anyaman janur.
 🎎 Budaya & Tradisi|Permainan Anak|Permainan tradisional yang menggunakan papan catur dan 16 buah bidak per pemain disebut…|Catur|Dakon|Ular tangga|Halma|Catur dimainkan oleh dua orang dengan masing-masing 16 bidak.
 🎎 Budaya & Tradisi|Permainan Anak|Bidak catur yang bergerak dalam garis lurus horizontal dan vertikal adalah…|Benteng|Kuda|Gajah|Pion|Benteng bergerak lurus secara horizontal atau vertikal.
 🎎 Budaya & Tradisi|Permainan Anak|Dalam catur, bidak yang dapat bergerak membentuk huruf L adalah…|Kuda|Benteng|Ratu|Raja|Kuda merupakan satu-satunya bidak yang dapat melompati bidak lain.
@@ -1136,7 +1136,7 @@
 🎎 Budaya & Tradisi|Mitologi Hindu & Nusantara|Dalam mitos Indonesia, makhluk kecil yang dipercaya mencuri uang disebut…|Tuyul|Pocong|Genderuwo|Wewe Gombel|Tuyul digambarkan seperti anak kecil gundul.
 🎎 Budaya & Tradisi|Mitologi Hindu & Nusantara|Dalam mitos Indonesia, hantu yang dibungkus kain kafan disebut…|Pocong|Tuyul|Kuntilanak|Genderuwo|Pocong sering muncul dalam cerita horor.
 🎎 Budaya & Tradisi|Mitologi Hindu & Nusantara|Dalam mitos Indonesia, hantu perempuan berambut panjang dengan baju putih adalah…|Kuntilanak|Pocong|Tuyul|Genderuwo|Kuntilanak sering muncul di film horor.
-🎎 Budaya & Tradisi|Mitologi Hindu & Nusantara|Dalam legenda, pedang yang dicabut oleh Raja Arthur bernama…|Excalibur|Mjolnir|Durandal|Kusanagi|Excalibur adalah pedang legendaris.
+🎎 Budaya & Tradisi|Mitologi Hindu & Nusantara|Pedang legendaris Raja Arthur dalam kisah Inggris bernama…|Excalibur|Mjolnir|Durandal|Kusanagi|Excalibur adalah pedang legendaris.
 🎎 Budaya & Tradisi|Mitologi Hindu & Nusantara|Dewi matahari dalam mitologi Jepang disebut…|Amaterasu|Izanami|Benzaiten|Kaguya|Amaterasu merupakan dewi matahari dalam tradisi Shinto.
 🎎 Budaya & Tradisi|Mitologi Hindu & Nusantara|Dewa badai dan laut dalam mitologi Jepang adalah…|Susanoo|Amaterasu|Tsukuyomi|Inari|Susanoo merupakan saudara Amaterasu dalam mitologi Jepang.
 🎎 Budaya & Tradisi|Mitologi Hindu & Nusantara|Dewa bulan dalam mitologi Jepang dikenal sebagai…|Tsukuyomi|Amaterasu|Susanoo|Hachiman|Tsukuyomi dikaitkan dengan bulan dan malam.
@@ -1353,7 +1353,7 @@
 🍜 Bahasa & Kuliner|Makanan Asia|Wasabi biasanya dimakan bersama…|Sushi|Pizza|Burger|Taco|Wasabi memberi rasa pedas yang menyengat.
 🍜 Bahasa & Kuliner|Makanan Asia|Sup tom yum adalah makanan khas…|Thailand|Vietnam|Laos|Kamboja|Tom yum terkenal asam dan pedas.
 🍜 Bahasa & Kuliner|Makanan Asia|Mochi adalah kue ketan khas…|Jepang|Korea|China|Thailand|Mochi sering diisi pasta kacang manis.
-🍜 Bahasa & Kuliner|Makanan Asia|Makanan tradisional Jepang berupa mi soba dibuat dari tepung…|Soba atau gandum kuda|Jagung|Singkong|Kacang kedelai|Soba adalah nama Jepang untuk buckwheat.
+🍜 Bahasa & Kuliner|Makanan Asia|Makanan tradisional Jepang berupa mi soba dibuat dari tepung…|Soba (buckwheat)|Jagung|Singkong|Kacang kedelai|Soba adalah nama Jepang untuk buckwheat.
 🍜 Bahasa & Kuliner|Makanan Asia|Mi udon Jepang memiliki ciri utama…|Tebal dan kenyal|Sangat tipis seperti bihun|Terbuat dari kentang|Selalu disajikan dingin|Udon merupakan mi gandum Jepang yang tebal.
 🍜 Bahasa & Kuliner|Makanan Asia|Mi soba Jepang biasanya berwarna…|Cokelat keabu-abuan|Merah terang|Hijau neon|Putih transparan|Tepung buckwheat memberi warna dan rasa khas pada soba.
 🍜 Bahasa & Kuliner|Makanan Asia|Saus kedelai fermentasi khas Jepang disebut…|Shoyu|Gochujang|Miso merah|Sambal oelek|Shoyu adalah kecap asin Jepang.
@@ -1408,7 +1408,7 @@
 🍜 Bahasa & Kuliner|Makanan Amerika & Timur Tengah|Sandwich asal Amerika Serikat yang berisi daging sapi cincang pipih disebut…|Hamburger|Panini|Taco|Bánh mì|Hamburger modern populer di Amerika Serikat.
 🍜 Bahasa & Kuliner|Makanan Amerika & Timur Tengah|Hidangan daging panggang yang disajikan dalam roti pita dan populer di Yunani disebut…|Gyro|Sushi|Pierogi|Raclette|Gyro biasanya berisi daging panggang yang diiris tipis.
 🍜 Bahasa & Kuliner|Makanan Amerika & Timur Tengah|Hidangan daging rebus berbumbu paprika yang terkenal dari Hungaria disebut…|Goulash|Gazpacho|Tempura|Baklava|Goulash merupakan masakan tradisional Hungaria.
-🍜 Bahasa & Kuliner|Makanan Amerika & Timur Tengah|Hidangan mie khas Indonesia yang dikenal sebagai mi goreng berasal dari tradisi kuliner…|Indonesia|Italia|Meksiko|Maroko|Mi goreng Indonesia dimasak dengan bumbu dan pelengkap lokal.
+🍜 Bahasa & Kuliner|Makanan Amerika & Timur Tengah|Mi goreng adalah hidangan yang mendapat pengaruh kuat dari kuliner…|Tionghoa|Italia|Meksiko|Maroko|Mi goreng berkembang dari tradisi mi tumis Tionghoa yang diberi bumbu khas Nusantara.
 🍜 Bahasa & Kuliner|Makanan Amerika & Timur Tengah|Daging panggang berputar pada tusuk vertikal yang populer di Timur Tengah dikenal sebagai…|Shawarma|Sashimi|Ratatouille|Paella|Shawarma dibuat dari lapisan daging yang dipanggang sambil berputar.
 🍜 Bahasa & Kuliner|Makanan Amerika & Timur Tengah|Hidangan Maroko yang dimasak dalam wadah tanah liat berbentuk kerucut disebut…|Tajine|Fondue|Biryani|Poutine|Tajine adalah nama hidangan sekaligus wadah masaknya.
 🍜 Bahasa & Kuliner|Makanan Amerika & Timur Tengah|Hidangan Yunani berupa daging panggang berlapis dengan terung dan saus béchamel disebut…|Moussaka|Ratatouille|Paella|Goulash|Moussaka merupakan hidangan berlapis yang populer di Yunani.
@@ -1891,7 +1891,7 @@
 🌌 Alam & Tubuh|Bintang & Galaksi|Teori ledakan awal terbentuknya alam semesta disebut…|Big Bang|Big Crunch|Big Freeze|Black Hole|Alam semesta diperkirakan berusia sekitar 13,8 miliar tahun.
 🌌 Alam & Tubuh|Bintang & Galaksi|Rasi bintang Orion dikenal dengan tiga bintang yang membentuk…|Sabuk|Mahkota|Ekor|Sayap|Sabuk Orion mudah dikenali di langit.
 🌌 Alam & Tubuh|Bintang & Galaksi|Bintang paling terang di langit malam adalah…|Sirius|Polaris|Betelgeuse|Antares|Sirius terletak di rasi Canis Major.
-🌌 Alam & Tubuh|Bintang & Galaksi|Bintang pusat galaksi Bima Sakti dikenal sebagai sumber radio kuat bernama…|Sagittarius A*|Proxima Centauri|Betelgeuse|Vega|Sagittarius A* adalah lubang hitam supermasif di pusat Bima Sakti.
+🌌 Alam & Tubuh|Bintang & Galaksi|Sumber radio kuat di pusat galaksi Bima Sakti yang berupa lubang hitam supermasif dikenal sebagai…|Sagittarius A*|Proxima Centauri|Betelgeuse|Vega|Sagittarius A* adalah lubang hitam supermasif di pusat Bima Sakti.
 🌌 Alam & Tubuh|Bintang & Galaksi|Galaksi besar yang menjadi tetangga Bima Sakti adalah…|Andromeda|Sombrero|Whirlpool|Triangulum II|Galaksi Andromeda merupakan galaksi spiral besar terdekat dengan Bima Sakti.
 🌌 Alam & Tubuh|Bintang & Galaksi|Awan gas dan debu tempat banyak bintang baru terbentuk disebut…|Nebula|Pulsar|Quasar|Meteoroid|Nebula dapat menjadi wilayah pembentukan bintang.
 🌌 Alam & Tubuh|Bintang & Galaksi|Ledakan dahsyat pada tahap akhir kehidupan bintang tertentu disebut…|Supernova|Gerhana|Transit|Konjungsi|Supernova dapat membuat bintang tampak sangat terang untuk sementara.
@@ -1970,7 +1970,7 @@
 🌌 Alam & Tubuh|Serangga, Ikan & Amfibi|Kumbang termasuk ordo serangga…|Coleoptera|Lepidoptera|Diptera|Odonata|Kumbang memiliki sayap depan keras yang disebut elitra.
 🌌 Alam & Tubuh|Serangga, Ikan & Amfibi|Nyamuk termasuk ordo serangga…|Diptera|Coleoptera|Lepidoptera|Orthoptera|Diptera berarti serangga bersayap dua.
 🌌 Alam & Tubuh|Serangga, Ikan & Amfibi|Hewan yang makanannya terutama berupa serangga disebut…|Insektivora|Herbivora|Frugivora|Granivora|Trenggiling dan beberapa jenis kelelawar adalah insektivora.
-🌌 Alam & Tubuh|Serangga, Ikan & Amfibi|Kaki depan belalang yang digunakan untuk meloncat disebut kaki…|Belakang|Depan|Tengah|Semua sama panjang|Kaki belakang belalang berkembang kuat untuk melompat.
+🌌 Alam & Tubuh|Serangga, Ikan & Amfibi|Kaki belalang yang digunakan untuk meloncat adalah kaki…|Belakang|Depan|Tengah|Semua sama panjang|Kaki belakang belalang berkembang kuat untuk melompat.
 🌌 Alam & Tubuh|Serangga, Ikan & Amfibi|Perubahan bentuk tubuh dari berudu menjadi katak dewasa disebut…|Metamorfosis|Mimikri|Migrasi|Hibernasi|Katak mengalami metamorfosis dari tahap berudu menuju bentuk dewasa.
 🌌 Alam & Tubuh|Serangga, Ikan & Amfibi|Organ yang digunakan ikan untuk mengatur daya apung pada banyak spesies ikan bertulang sejati adalah…|Gelembung renang|Paru-paru buku|Kantung tinta|Rongga mantel|Gelembung renang membantu ikan mengatur posisi di air tanpa terus berenang.
 🌌 Alam & Tubuh|Serangga, Ikan & Amfibi|Hiu termasuk golongan…|Ikan|Mamalia|Reptil|Moluska|Hiu bernapas dengan insang.
@@ -2276,7 +2276,7 @@
 💻 Teknologi & Bisnis|Pemrograman & Data|Satuan penyimpanan data terkecil adalah…|Bit|Byte|Kilobyte|Megabyte|Bit hanya bernilai 0 atau 1.
 💻 Teknologi & Bisnis|Pemrograman & Data|Satu byte terdiri dari…|8 bit|4 bit|16 bit|10 bit|Satu byte setara delapan bit.
 💻 Teknologi & Bisnis|Pemrograman & Data|Proses mengembalikan data terenkripsi ke bentuk yang dapat dibaca disebut…|Dekripsi|Kompilasi|Fragmentasi|Virtualisasi|Dekripsi menggunakan kunci atau metode yang sesuai untuk membaca kembali data.
-💻 Teknologi & Bisnis|Pemrograman & Data|Perusahaan yang mengembangkan sistem operasi Linux pada awalnya adalah proyek yang dibuat oleh…|Linus Torvalds|Bill Gates|Steve Jobs|Tim Berners-Lee|Linus Torvalds memulai pengembangan kernel Linux pada 1991.
+💻 Teknologi & Bisnis|Pemrograman & Data|Kernel Linux pertama kali dibuat oleh…|Linus Torvalds|Bill Gates|Steve Jobs|Tim Berners-Lee|Linus Torvalds memulai pengembangan kernel Linux pada 1991.
 💻 Teknologi & Bisnis|Pemrograman & Data|Sistem operasi komputer yang bersifat open source dan menggunakan kernel Linux adalah…|Ubuntu|Windows 11|macOS|iOS|Ubuntu merupakan distribusi Linux yang banyak digunakan.
 💻 Teknologi & Bisnis|Pemrograman & Data|Bahasa yang banyak digunakan untuk mengelola dan menanyakan data dalam basis data relasional adalah…|SQL|CSS|PNG|MP3|SQL merupakan singkatan dari Structured Query Language.
 💻 Teknologi & Bisnis|Pemrograman & Data|Kumpulan data terorganisasi yang dapat diakses dan dikelola disebut…|Basis data|Browser|Sistem operasi|Kartu grafis|Basis data menyimpan data dalam struktur tertentu agar mudah dikelola.
@@ -2352,7 +2352,7 @@
 💻 Teknologi & Bisnis|Merek & BUMN Indonesia|Kepanjangan BUMN adalah…|Badan Usaha Milik Negara|Badan Umum Milik Negara|Bank Usaha Milik Negara|Badan Usaha Milik Nusantara|Contoh BUMN adalah Pertamina dan PLN.
 💻 Teknologi & Bisnis|Merek & BUMN Indonesia|Warung Tegal atau Warteg berasal dari daerah…|Tegal|Tangerang|Tasikmalaya|Tuban|Tegal berada di Jawa Tengah.
 💻 Teknologi & Bisnis|Merek & BUMN Indonesia|Angkringan identik dengan kota…|Yogyakarta|Denpasar|Banda Aceh|Jayapura|Angkringan menjual nasi kucing dan gorengan.
-💻 Teknologi & Bisnis|Merek & BUMN Indonesia|Merek mi instan Indomie pertama kali diluncurkan oleh…|Indofood|Mayora|Wings Group|Garudafood|Indomie adalah merek mi instan dari Indofood.
+💻 Teknologi & Bisnis|Merek & BUMN Indonesia|Merek mi instan Indomie kini diproduksi oleh perusahaan…|Indofood|Mayora|Wings Group|Garudafood|Indomie adalah merek mi instan dari Indofood.
 💻 Teknologi & Bisnis|Merek & BUMN Indonesia|Merek biskuit Roma berada di bawah perusahaan…|Mayora|Indofood|Wings Group|Danone|Roma merupakan salah satu merek produk Mayora Indah.
 💻 Teknologi & Bisnis|Merek & BUMN Indonesia|Merek minuman Teh Pucuk Harum diproduksi oleh…|Mayora|Sosro|Ultra Jaya|Indofood|Teh Pucuk Harum merupakan produk dari Mayora Indah.
 💻 Teknologi & Bisnis|Merek & BUMN Indonesia|Merek air mineral Le Minerale diproduksi oleh…|Mayora|Danone|Nestlé|Coca-Cola|Le Minerale merupakan salah satu merek air minum dalam kemasan dari Mayora.
@@ -2476,7 +2476,7 @@
 💻 Teknologi & Bisnis|Merek & Perusahaan Dunia|Orang yang tidak bekerja tetapi aktif mencari pekerjaan dan tersedia untuk bekerja termasuk…|Penganggur|Pekerja penuh|Pensiunan otomatis|Pemilik modal saja|Definisi pengangguran bergantung pada kriteria statistik tenaga kerja.
 💻 Teknologi & Bisnis|Merek & Perusahaan Dunia|Jumlah output yang dihasilkan per unit input disebut…|Produktivitas|Inflasi|Likuiditas|Ekuitas|Produktivitas mengukur efisiensi penggunaan sumber daya.
 💻 Teknologi & Bisnis|Merek & Perusahaan Dunia|Barang atau layanan yang dapat digunakan banyak orang dan sulit mengecualikan pengguna disebut…|Barang publik|Barang privat|Barang inferior|Barang substitusi|Pertahanan nasional sering menjadi contoh barang publik dalam teori ekonomi.
-💻 Teknologi & Bisnis|Merek & Perusahaan Dunia|Kemampuan membayar kewajiban ketika jatuh tempo disebut…|Solvabilitas atau kemampuan memenuhi kewajiban|Volatilitas|Diversifikasi|Apresiasi|Solvabilitas menilai kemampuan entitas memenuhi kewajiban keuangannya.
+💻 Teknologi & Bisnis|Merek & Perusahaan Dunia|Kemampuan membayar kewajiban jangka pendek ketika jatuh tempo disebut…|Likuiditas|Volatilitas|Diversifikasi|Apresiasi|Likuiditas menunjukkan seberapa mudah sebuah entitas melunasi kewajiban jangka pendeknya.
 💻 Teknologi & Bisnis|Merek & Perusahaan Dunia|Kegiatan merencanakan, mengatur, dan mengawasi penggunaan uang disebut…|Manajemen keuangan|Pemasaran|Distribusi fisik|Konsumsi kolektif|Manajemen keuangan mencakup perencanaan anggaran, tabungan, utang, dan tujuan keuangan.
 💻 Teknologi & Bisnis|Merek & Perusahaan Dunia|Tambahan kepuasan dari mengonsumsi satu unit tambahan barang disebut…|Utilitas marjinal|Biaya tetap|Laba akuntansi|Pendapatan nasional|Utilitas marjinal mengukur perubahan kepuasan dari konsumsi tambahan.
 🎬 Hiburan|Lagu & Musisi Indonesia|Band Dewa 19 berasal dari kota…|Surabaya|Bandung|Jakarta|Medan|Dewa 19 dibentuk oleh Ahmad Dhani.
@@ -2505,7 +2505,7 @@
 🎬 Hiburan|Lagu & Musisi Indonesia|Penyanyi Indonesia yang membawakan lagu “Januari” adalah…|Glenn Fredly|Afgan|Tulus|Judika|Januari merupakan salah satu lagu populer Glenn Fredly.
 🎬 Hiburan|Lagu & Musisi Indonesia|Penyanyi Indonesia yang terkenal lewat lagu “Bukan Cinta Biasa” adalah…|Afgan|Tulus|Rizky Febian|Ari Lasso|Afgan merilis lagu tersebut pada awal karier solonya.
 🎬 Hiburan|Lagu & Musisi Indonesia|Penyanyi yang membawakan lagu “Cinta dan Rahasia” bersama Yura Yunita adalah…|Glenn Fredly|Iwan Fals|Rizky Febian|Ari Lasso|Lagu Cinta dan Rahasia dinyanyikan Yura Yunita bersama Glenn Fredly.
-🎬 Hiburan|Lagu & Musisi Indonesia|Lagu “Terukir di Bintang” dibawakan oleh…|Yura Yunita|Raisa|Rossa|Isyana Sarasvati|Yura Yunita dikenal lewat lagu Terukir di Bintang.
+🎬 Hiburan|Lagu & Musisi Indonesia|Lagu “Terukir di Bintang” dibawakan oleh penyanyi asal Malaysia bernama…|Yuna|Yura Yunita|Siti Nurhaliza|Agnez Mo|Lagu itu dinyanyikan Yuna dan populer di Malaysia dan Indonesia.
 🎬 Hiburan|Lagu & Musisi Indonesia|Penyanyi yang dikenal lewat lagu “Kesempurnaan Cinta” adalah…|Rizky Febian|Afgan|Tulus|Judika|Kesempurnaan Cinta menjadi salah satu lagu awal Rizky Febian.
 🎬 Hiburan|Lagu & Musisi Indonesia|Penyanyi yang membawakan lagu “Hampa” adalah…|Ari Lasso|Once Mekel|Ariel|Duta|Hampa merupakan salah satu lagu solo populer Ari Lasso.
 🎬 Hiburan|Lagu & Musisi Indonesia|Penyanyi dangdut yang dikenal dengan julukan Raja Dangdut adalah…|Rhoma Irama|Didi Kempot|Iwan Fals|Chrisye|Rhoma Irama berpengaruh besar dalam perkembangan musik dangdut.
@@ -2578,7 +2578,7 @@
 🎬 Hiburan|Band & Musisi Dunia|Band rock Indonesia yang merilis album “Semut Hitam” adalah…|God Bless|Slank|Padi|Noah|Semut Hitam merupakan album terkenal God Bless.
 🎬 Hiburan|Band & Musisi Dunia|Alat musik petik tradisional Jepang dengan banyak dawai dan bentuk panjang disebut…|Koto|Sitar|Gambus|Ukulele|Koto dimainkan dengan menggunakan plektrum kecil pada jari.
 🎬 Hiburan|Band & Musisi Dunia|Alat musik petik tradisional Jepang berdawai tiga bernama…|Shamisen|Koto|Sitar|Sasando|Shamisen memiliki badan kecil berlapis kulit dan leher panjang.
-🎬 Hiburan|Band & Musisi Dunia|Genre musik Jamaika yang menjadi cikal bakal ska dan reggae adalah…|Ska|Flamenco|Fado|Bluegrass|Ska berkembang di Jamaika pada akhir 1950-an.
+🎬 Hiburan|Band & Musisi Dunia|Genre musik tradisional Jamaika yang menjadi cikal bakal ska adalah…|Mento|Flamenco|Fado|Bluegrass|Mento berkembang sebelum ska dan reggae di Jamaika.
 🎬 Hiburan|Band & Musisi Dunia|Musik reggae sangat erat dengan negara…|Jamaika|Brasil|Spanyol|Mesir|Reggae berkembang di Jamaika dan dipopulerkan Bob Marley.
 🎬 Hiburan|Band & Musisi Dunia|Musisi yang dijuluki King of Reggae adalah…|Bob Marley|Elvis Presley|Michael Jackson|Louis Armstrong|Bob Marley menjadi tokoh penting musik reggae dunia.
 🎬 Hiburan|Band & Musisi Dunia|Genre musik yang berasal dari komunitas Afrika-Amerika di New Orleans adalah…|Jazz|Flamenco|K-pop|Fado|Jazz berkembang di New Orleans pada awal abad ke-20.
@@ -2885,7 +2885,7 @@
 🎨 Seni & Olahraga|Seni Pertunjukan & Tradisi Jepang|Tarian tradisional Spanyol yang terkenal adalah…|Flamenco|Tango|Samba|Waltz|Flamenco berasal dari Andalusia.
 🎨 Seni & Olahraga|Seni Pertunjukan & Tradisi Jepang|Tarian khas Argentina yang terkenal adalah…|Tango|Samba|Flamenco|Waltz|Tango lahir di Buenos Aires.
 🎨 Seni & Olahraga|Seni Pertunjukan & Tradisi Jepang|Tarian karnaval khas Brasil adalah…|Samba|Tango|Flamenco|Waltz|Samba sangat terkenal di Rio de Janeiro.
-🎨 Seni & Olahraga|Seni Pertunjukan & Tradisi Jepang|Karya seni yang dibuat dengan memotong dan menyusun kertas lipat dari Jepang disebut…|Origami|Ikebana|Shodo|Kintsugi|Origami adalah seni melipat kertas menjadi bentuk tertentu.
+🎨 Seni & Olahraga|Seni Pertunjukan & Tradisi Jepang|Seni melipat kertas menjadi bentuk burung bangau dan bentuk lain dari Jepang disebut…|Origami|Ikebana|Shodo|Kintsugi|Origami adalah seni melipat kertas menjadi bentuk tertentu.
 🎨 Seni & Olahraga|Seni Pertunjukan & Tradisi Jepang|Seni merangkai bunga tradisional Jepang dikenal sebagai…|Ikebana|Origami|Kabuki|Noh|Ikebana menekankan susunan, garis, ruang, dan keselarasan bunga.
 🎨 Seni & Olahraga|Novel, Penulis & Lainnya|Novel “Oliver Twist” ditulis oleh…|Charles Dickens|Jane Austen|Mark Twain|Leo Tolstoy|Dickens berasal dari Inggris.
 🎨 Seni & Olahraga|Novel, Penulis & Lainnya|Novel “Pride and Prejudice” ditulis oleh…|Jane Austen|Charlotte Brontë|Emily Brontë|Virginia Woolf|Novel itu terbit tahun 1813.
