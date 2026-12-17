@@ -1,0 +1,24 @@
+{
+ "name": "Tanya Jawab Bareng",
+ "short_name": "Tanya Jawab",
+ "description": "Trivia bahasa Indonesia untuk main bareng teman",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f4faff",
+ "theme_color": "#eaf6ff",
+ "lang": "id",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
